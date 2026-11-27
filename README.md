@@ -1,0 +1,27 @@
+# CV. Karya Putra Ragil
+
+Bilingual (ID/EN) company profile built with Next.js (App Router) and Tailwind CSS.
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+## Where to edit
+
+| What | File |
+|---|---|
+| Menu, footer and call-to-action text | `lib/site.js` |
+| FAQ (visible text and structured data) | `lib/faq.js` |
+| Business structured data | `lib/schema.js` |
+| Production domain (canonical URLs, sitemap) | `lib/seo.js` |
+| Page content | `app/(id)/` and `app/(en)/` |
+| Visual style | `app/modern.css` (loaded after `app/theme.css`) |
+
+## Environment variables
+
+| Name | Purpose |
+|---|---|
+| `GOOGLE_SITE_VERIFICATION` | Optional. Google Search Console HTML-tag verification code. |
