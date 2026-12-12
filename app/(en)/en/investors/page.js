@@ -1,5 +1,6 @@
 import Image from "next/image";
 import CtaSection from "@/components/CtaSection";
+import FormSection from "@/components/FormSection";
 import Faq from "@/components/Faq";
 import JsonLd from "@/components/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
@@ -22,7 +23,7 @@ export default function InvestorsEnPage() {
       <main>
         <section className="hero-sub">
           <div className="bg">
-            <Image src="/images/f029f0c7-9a69-4392-bcbe-ce5308011fa2.png" alt="" loading="eager" width={1376} height={768} sizes="(max-width: 767px) 100vw, 50vw" />
+            <Image src="/images/f029f0c7-9a69-4392-bcbe-ce5308011fa2.png" alt="Workers welding a steel structure on a construction site at dusk" loading="eager" width={1376} height={768} sizes="(max-width: 767px) 100vw, 50vw" />
           </div>
           <div className="wrap relative">
             <p className="kicker reveal">{"Investors & Partnerships"}</p>
@@ -78,7 +79,7 @@ export default function InvestorsEnPage() {
                     <path d="M8 40h32" />
                     <rect x="12" y="28" width="24" height="12" />
                     <rect x="16" y="18" width="16" height="10" />
-                    <path d="M24 8v10" stroke="#FE531D" />
+                    <path d="M24 8v10" stroke="#DD611F" />
                   </svg>
                 </div>
                 <div className="ucard-body">
@@ -96,7 +97,7 @@ export default function InvestorsEnPage() {
                     <circle cx="12" cy="24" r="5" />
                     <circle cx="36" cy="12" r="5" />
                     <circle cx="36" cy="36" r="5" />
-                    <path d="M17 22l14-8M17 26l14 8" stroke="#FE531D" />
+                    <path d="M17 22l14-8M17 26l14 8" stroke="#DD611F" />
                   </svg>
                 </div>
                 <div className="ucard-body">
@@ -112,7 +113,7 @@ export default function InvestorsEnPage() {
                 <div className="ucard-ico">
                   <svg className="uico" viewBox="0 0 48 48" fill="none" stroke="#1A1A1A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <path d="M24 6l14 6v10c0 9-6 16-14 20-8-4-14-11-14-20V12z" />
-                    <path d="M18 24l4 4 8-8" stroke="#FE531D" />
+                    <path d="M18 24l4 4 8-8" stroke="#DD611F" />
                   </svg>
                 </div>
                 <div className="ucard-body">
@@ -157,15 +158,15 @@ export default function InvestorsEnPage() {
               </li>
               <li className="itl-i reveal">
                 <span className="itl-dot" />
-                <p className="itl-k">Next</p>
+                <p className="itl-k">Today</p>
                 <h3 className="itl-t">{"Food & Beverage"}</h3>
                 <p className="itl-d">A culinary unit complementing our food supply trade.</p>
               </li>
               <li className="itl-i reveal">
                 <span className="itl-dot" />
-                <p className="itl-k">Planned</p>
-                <h3 className="itl-t">{"Tour & Travel"}</h3>
-                <p className="itl-d">Travel services as the group grows.</p>
+                <p className="itl-k">Today</p>
+                <h3 className="itl-t">{"Tour & Travel (Rental & Charter)"}</h3>
+                <p className="itl-d">Rental, charter and tour travel services.</p>
               </li>
               <li className="itl-i reveal">
                 <span className="itl-dot" />
@@ -194,7 +195,7 @@ export default function InvestorsEnPage() {
                   <svg className="uico" viewBox="0 0 48 48" fill="none" stroke="#1A1A1A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <path d="M14 6h14l8 8v28H14z" />
                     <path d="M28 6v8h8" />
-                    <path d="M19 24h12M19 30h12M19 36h7" stroke="#FE531D" />
+                    <path d="M19 24h12M19 30h12M19 36h7" stroke="#DD611F" />
                   </svg>
                 </div>
                 <div className="ucard-body">
@@ -210,7 +211,7 @@ export default function InvestorsEnPage() {
                 <div className="ucard-ico">
                   <svg className="uico" viewBox="0 0 48 48" fill="none" stroke="#1A1A1A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <path d="M24 6l14 6v10c0 9-6 16-14 20-8-4-14-11-14-20V12z" />
-                    <path d="M18 24l4 4 8-8" stroke="#FE531D" />
+                    <path d="M18 24l4 4 8-8" stroke="#DD611F" />
                   </svg>
                 </div>
                 <div className="ucard-body">
@@ -226,7 +227,7 @@ export default function InvestorsEnPage() {
                 <div className="ucard-ico">
                   <svg className="uico" viewBox="0 0 48 48" fill="none" stroke="#1A1A1A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <rect x="6" y="12" width="36" height="24" rx="2" />
-                    <circle cx="16" cy="24" r="4" stroke="#FE531D" />
+                    <circle cx="16" cy="24" r="4" stroke="#DD611F" />
                     <path d="M26 20h10M26 26h8" />
                   </svg>
                 </div>
@@ -262,7 +263,7 @@ export default function InvestorsEnPage() {
                 <div className="ucard-ico">
                   <svg className="uico" viewBox="0 0 48 48" fill="none" stroke="#1A1A1A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <path d="M6 22l8-8 8 4 6-4 14 10-8 8" />
-                    <path d="M14 26l8 8 4-2 4 4" stroke="#FE531D" />
+                    <path d="M14 26l8 8 4-2 4 4" stroke="#DD611F" />
                     <path d="M6 22l6 6" />
                   </svg>
                 </div>
@@ -280,8 +281,8 @@ export default function InvestorsEnPage() {
                   <svg className="uico" viewBox="0 0 48 48" fill="none" stroke="#1A1A1A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <rect x="6" y="14" width="22" height="18" />
                     <path d="M28 20h8l6 6v6H28z" />
-                    <circle cx="14" cy="36" r="3" stroke="#FE531D" />
-                    <circle cx="34" cy="36" r="3" stroke="#FE531D" />
+                    <circle cx="14" cy="36" r="3" stroke="#DD611F" />
+                    <circle cx="34" cy="36" r="3" stroke="#DD611F" />
                   </svg>
                 </div>
                 <div className="ucard-body">
@@ -298,7 +299,7 @@ export default function InvestorsEnPage() {
                   <svg className="uico" viewBox="0 0 48 48" fill="none" stroke="#1A1A1A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <path d="M24 42V22" />
                     <path d="M24 26c-8 0-12-5-12-12 8 0 12 5 12 12z" />
-                    <path d="M24 22c0-7 4-12 12-12 0 7-4 12-12 12z" stroke="#FE531D" />
+                    <path d="M24 22c0-7 4-12 12-12 0 7-4 12-12 12z" stroke="#DD611F" />
                   </svg>
                 </div>
                 <div className="ucard-body">
@@ -306,7 +307,7 @@ export default function InvestorsEnPage() {
                     <span className="unum">03</span>
                   </div>
                   <h3 className="uname">New unit development</h3>
-                  <p className="udesc">{"Help grow our Food & Beverage and Tour & Travel units from the early stage."}</p>
+                  <p className="udesc">{"Help grow our Food & Beverage and Tour & Travel units, including rental and charter."}</p>
                 </div>
                 <span className="ubar" aria-hidden="true" />
               </div>
@@ -320,7 +321,7 @@ export default function InvestorsEnPage() {
                 <svg className="uico" viewBox="0 0 48 48" fill="none" stroke="#1A1A1A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M14 6h14l8 8v28H14z" />
                   <path d="M28 6v8h8" />
-                  <path d="M19 24h12M19 30h12M19 36h7" stroke="#FE531D" />
+                  <path d="M19 24h12M19 30h12M19 36h7" stroke="#DD611F" />
                 </svg>
               </div>
               <div className="idoc-t">
@@ -342,6 +343,7 @@ export default function InvestorsEnPage() {
             </div>
           </div>
         </section>
+        <FormSection kind="investor" lang="en" />
         <Faq page="investor" lang="en" className="sec light" />
         <CtaSection lang="en" />
       </main>

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { COPY, ROUTES, WHATSAPP_URL } from "@/lib/site";
+import { CONTACT, COPY, ROUTES, WHATSAPP_URL } from "@/lib/site";
 
 export default function CtaSection({ lang }) {
   const { cta } = COPY[lang];
@@ -20,7 +20,7 @@ export default function CtaSection({ lang }) {
             <p>{cta.body}</p>
           </div>
           <div className="cta-actions">
-            <Link href={ROUTES[lang][5]} className="btn btn-ink">
+            <Link href={ROUTES[lang][CONTACT]} className="btn btn-ink">
               {cta.button} <span className="arr">→</span>
             </Link>
             <a href={WHATSAPP_URL} className="btn btn-ink-line">

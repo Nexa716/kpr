@@ -21,7 +21,7 @@ export default function AboutEnPage() {
       <main>
         <section className="hero-sub">
           <div className="bg">
-            <Image src="/images/27f67b10-2590-4507-b476-5b2c6f15793a.jpg" alt="" loading="eager" width={2560} height={1438} sizes="(max-width: 767px) 100vw, 50vw" />
+            <Image src="/images/27f67b10-2590-4507-b476-5b2c6f15793a.jpg" alt="Steel frames and hollow sections in a metal fabrication workshop" loading="eager" width={2560} height={1438} sizes="(max-width: 767px) 100vw, 50vw" />
           </div>
           <div className="wrap relative">
             <p className="kicker reveal">About Us</p>
@@ -42,10 +42,10 @@ export default function AboutEnPage() {
             </div>
             <div className="lg:col-span-6 lg:col-start-7 asym reveal">
               <div className="photo asym-a aspect-[4/5]">
-                <Image src="/images/aa82cfa7-12a9-4bbf-9150-cda609366d8f.jpg" alt="" loading="lazy" width={1024} height={768} sizes="(max-width: 767px) 100vw, 50vw" />
+                <Image src="/images/aa82cfa7-12a9-4bbf-9150-cda609366d8f.jpg" alt="Custom steel gate with wayang gunungan ornaments" loading="lazy" width={1024} height={768} sizes="(max-width: 767px) 100vw, 50vw" />
               </div>
               <div className="photo asym-b aspect-square">
-                <Image src="/images/27f67b10-2590-4507-b476-5b2c6f15793a.jpg" alt="" loading="lazy" width={2560} height={1438} sizes="(max-width: 767px) 100vw, 50vw" />
+                <Image src="/images/27f67b10-2590-4507-b476-5b2c6f15793a.jpg" alt="Steel frames and hollow sections in a metal fabrication workshop" loading="lazy" width={2560} height={1438} sizes="(max-width: 767px) 100vw, 50vw" />
               </div>
             </div>
           </div>

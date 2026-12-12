@@ -22,7 +22,7 @@ export default function BusinessUnitsEnPage() {
       <main>
         <section className="hero-sub">
           <div className="bg">
-            <Image src="/images/235b06ad-8fec-4c43-be0d-e81a56ed5c21.jpg" alt="" loading="eager" width={1024} height={1024} sizes="(max-width: 767px) 100vw, 50vw" />
+            <Image src="/images/235b06ad-8fec-4c43-be0d-e81a56ed5c21.jpg" alt="Canopy and white gate installed on a house" loading="eager" width={1024} height={1024} sizes="(max-width: 767px) 100vw, 50vw" />
           </div>
           <div className="wrap relative">
             <p className="kicker reveal">Business Units</p>
@@ -44,8 +44,8 @@ export default function BusinessUnitsEnPage() {
                     <path d="M14 27h2M18 27h2M14 32h2M18 32h2M14 37h2M18 37h2" />
                     <path d="M32 42V8" />
                     <path d="M26 8h18M32 8l-6 6M32 14h6" />
-                    <path d="M40 8v12" stroke="#FE531D" />
-                    <rect x="38" y="20" width="4" height="4" stroke="#FE531D" />
+                    <path d="M40 8v12" stroke="#DD611F" />
+                    <rect x="38" y="20" width="4" height="4" stroke="#DD611F" />
                   </svg>
                 </div>
                 <div className="ucard-body">
@@ -67,7 +67,7 @@ export default function BusinessUnitsEnPage() {
                   <span className="uarrow">→</span>
                 </div>
                 <div className="uphoto">
-                  <Image src="/images/235b06ad-8fec-4c43-be0d-e81a56ed5c21.jpg" alt="Construction & Civil Works" loading="lazy" width={1024} height={1024} sizes="(max-width: 767px) 100vw, 50vw" />
+                  <Image src="/images/235b06ad-8fec-4c43-be0d-e81a56ed5c21.jpg" alt="Canopy and white gate installed on a house" loading="lazy" width={1024} height={1024} sizes="(max-width: 767px) 100vw, 50vw" />
                 </div>
                 <span className="ubar" aria-hidden="true" />
               </Link>
@@ -76,7 +76,7 @@ export default function BusinessUnitsEnPage() {
                   <svg className="uico" viewBox="0 0 48 48" fill="none" stroke="#1A1A1A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <path d="M10 30c0-9 6-16 14-16s14 7 14 16" />
                     <path d="M8 30h32v6a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4z" />
-                    <rect x="16" y="31" width="16" height="5" rx="1" stroke="#FE531D" />
+                    <rect x="16" y="31" width="16" height="5" rx="1" stroke="#DD611F" />
                     <path d="M24 14V9M20 10h8" />
                   </svg>
                 </div>
@@ -99,14 +99,14 @@ export default function BusinessUnitsEnPage() {
                   <span className="uarrow">→</span>
                 </div>
                 <div className="uphoto">
-                  <Image src="/images/aa82cfa7-12a9-4bbf-9150-cda609366d8f.jpg" alt="Welding & Metal Fabrication" loading="lazy" width={1024} height={768} sizes="(max-width: 767px) 100vw, 50vw" />
+                  <Image src="/images/aa82cfa7-12a9-4bbf-9150-cda609366d8f.jpg" alt="Custom steel gate with wayang gunungan ornaments" loading="lazy" width={1024} height={768} sizes="(max-width: 767px) 100vw, 50vw" />
                 </div>
                 <span className="ubar" aria-hidden="true" />
               </Link>
               <Link id="mechanical-electrical" style={{ scrollMarginTop: "6rem" }} href="/en/contact" className="ucard ucard-lg reveal">
                 <div className="ucard-ico">
                   <svg className="uico" viewBox="0 0 48 48" fill="none" stroke="#1A1A1A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                    <circle cx="24" cy="24" r="6" stroke="#FE531D" />
+                    <circle cx="24" cy="24" r="6" stroke="#DD611F" />
                     <path d="M24 6v6M24 36v6M6 24h6M36 24h6M11.3 11.3l4.2 4.2M32.5 32.5l4.2 4.2M11.3 36.7l4.2-4.2M32.5 15.5l4.2-4.2" />
                     <circle cx="24" cy="24" r="12" />
                   </svg>
@@ -130,7 +130,7 @@ export default function BusinessUnitsEnPage() {
                   <span className="uarrow">→</span>
                 </div>
                 <div className="uphoto">
-                  <Image src="/images/f029f0c7-9a69-4392-bcbe-ce5308011fa2.png" alt="Mechanical & Electrical" loading="lazy" width={1376} height={768} sizes="(max-width: 767px) 100vw, 50vw" />
+                  <Image src="/images/f029f0c7-9a69-4392-bcbe-ce5308011fa2.png" alt="Workers welding a steel structure on a construction site at dusk" loading="lazy" width={1376} height={768} sizes="(max-width: 767px) 100vw, 50vw" />
                 </div>
                 <span className="ubar" aria-hidden="true" />
               </Link>
@@ -139,7 +139,7 @@ export default function BusinessUnitsEnPage() {
                   <svg className="uico" viewBox="0 0 48 48" fill="none" stroke="#1A1A1A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <rect x="6" y="32" width="36" height="8" />
                     <rect x="10" y="22" width="28" height="10" />
-                    <rect x="14" y="12" width="20" height="10" stroke="#FE531D" />
+                    <rect x="14" y="12" width="20" height="10" stroke="#DD611F" />
                     <path d="M18 32v8M30 32v8M24 22v10" />
                   </svg>
                 </div>
@@ -162,7 +162,7 @@ export default function BusinessUnitsEnPage() {
                   <span className="uarrow">→</span>
                 </div>
                 <div className="uphoto">
-                  <Image src="/images/2197bb8c-56d0-44d7-98ce-32bf81c9e4bc.jpg" alt="Trading, Supply & Equipment Rental" loading="lazy" width={1024} height={1024} sizes="(max-width: 767px) 100vw, 50vw" />
+                  <Image src="/images/2197bb8c-56d0-44d7-98ce-32bf81c9e4bc.jpg" alt="Orange concrete mixer and scaffolding frames for equipment rental" loading="lazy" width={1024} height={1024} sizes="(max-width: 767px) 100vw, 50vw" />
                 </div>
                 <span className="ubar" aria-hidden="true" />
               </Link>
@@ -172,16 +172,16 @@ export default function BusinessUnitsEnPage() {
                     <path d="M10 22h24v8a10 10 0 0 1-10 10h-4a10 10 0 0 1-10-10z" />
                     <path d="M34 25h3a4 4 0 0 1 0 8h-4" />
                     <path d="M6 42h30" />
-                    <path d="M17 16c-2-2 2-4 0-7M23 16c-2-2 2-4 0-7M29 16c-2-2 2-4 0-7" stroke="#FE531D" />
+                    <path d="M17 16c-2-2 2-4 0-7M23 16c-2-2 2-4 0-7M29 16c-2-2 2-4 0-7" stroke="#DD611F" />
                   </svg>
                 </div>
                 <div className="ucard-body">
                   <div className="ucard-top">
                     <span className="unum">05</span>
-                    <span className="ubadge">In development</span>
+                    <span className="ubadge ubadge-ok">Active</span>
                   </div>
                   <h3 className="uname">{"Food & Beverage"}</h3>
-                  <p className="udesc">A culinary unit in development, complementing the food supply trade already running.</p>
+                  <p className="udesc">A culinary unit that complements our food supply trade.</p>
                   <ul className="ulist">
                     <li>Food ingredient trading</li>
                     <li>Culinary ventures</li>
@@ -193,7 +193,7 @@ export default function BusinessUnitsEnPage() {
                   <span className="uarrow">→</span>
                 </div>
                 <div className="uphoto">
-                  <Image src="/images/7fc75f7a-3f4f-4490-82c0-fa9ca4c5f7f6.jpg" alt="Food & Beverage" loading="lazy" width={1024} height={1024} sizes="(max-width: 767px) 100vw, 50vw" />
+                  <Image src="/images/7fc75f7a-3f4f-4490-82c0-fa9ca4c5f7f6.jpg" alt="Dining space with wooden tables and pendant lamps" loading="lazy" width={1024} height={1024} sizes="(max-width: 767px) 100vw, 50vw" />
                 </div>
                 <span className="ubar" aria-hidden="true" />
               </Link>
@@ -201,16 +201,16 @@ export default function BusinessUnitsEnPage() {
                 <div className="ucard-ico">
                   <svg className="uico" viewBox="0 0 48 48" fill="none" stroke="#1A1A1A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <path d="M6 26l8 2 8-8-12-8 4-2 16 4 6-6c2-2 5-2 6 0 1 1 1 4-1 6l-6 6 4 16-2 4-8-12-8 8 2 8-2 2-5-7-7-5z" />
-                    <path d="M6 44h14" stroke="#FE531D" />
+                    <path d="M6 44h14" stroke="#DD611F" />
                   </svg>
                 </div>
                 <div className="ucard-body">
                   <div className="ucard-top">
                     <span className="unum">06</span>
-                    <span className="ubadge">Planned</span>
+                    <span className="ubadge ubadge-ok">Active</span>
                   </div>
-                  <h3 className="uname">{"Tour & Travel"}</h3>
-                  <p className="udesc">Travel services planned to open as the group grows.</p>
+                  <h3 className="uname">{"Tour & Travel (Rental & Charter)"}</h3>
+                  <p className="udesc">Rental, charter and tour travel services.</p>
                   <ul className="ulist" />
                   <span className="umore">
                     {"View details "}
@@ -219,7 +219,7 @@ export default function BusinessUnitsEnPage() {
                   <span className="uarrow">→</span>
                 </div>
                 <div className="uphoto">
-                  <Image src="/images/cf6563f7-cfe0-420e-aeac-15ae6b12132d.jpg" alt="Tour & Travel" loading="lazy" width={819} height={1024} sizes="(max-width: 767px) 100vw, 50vw" />
+                  <Image src="/images/cf6563f7-cfe0-420e-aeac-15ae6b12132d.jpg" alt="Tall steel gate frame against the sky and a palm tree" loading="lazy" width={819} height={1024} sizes="(max-width: 767px) 100vw, 50vw" />
                 </div>
                 <span className="ubar" aria-hidden="true" />
               </Link>

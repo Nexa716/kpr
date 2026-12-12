@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import LangSwitch from "@/components/LangSwitch";
 import MobileMenu from "@/components/MobileMenu";
-import { COPY, ROUTES } from "@/lib/site";
+import { CONTACT, COPY, ROUTES } from "@/lib/site";
 
 const DESKTOP = 1100;
 
@@ -23,7 +23,7 @@ export default function Header({ lang }) {
     <Link key={href} href={href} className={href === pathname ? "on" : ""}>
       {copy.nav[i]}
     </Link>
-  ));
+  )).slice(1, CONTACT); // the logo links home and the button links to contact
 
   useEffect(() => setOpen(false), [pathname]);
 
@@ -91,11 +91,15 @@ export default function Header({ lang }) {
           <nav className="nav dnav gap-8" aria-label="Main">{links}</nav>
           <div className="dnav items-center gap-6">
             <LangSwitch lang={lang} />
-            <Link href={ROUTES[lang][5]} className="btn btn-line" style={{ padding: ".6rem 1.1rem" }}>
+            <Link href={ROUTES[lang][CONTACT]} className="btn btn-line" style={{ padding: ".6rem 1.1rem" }}>
               {copy.contactButton}
             </Link>
           </div>
           <div className="mnav items-center">
+            <LangSwitch lang={lang} />
+            <Link href={ROUTES[lang][CONTACT]} className="btn btn-line mnav-cta">
+              {copy.contactButton}
+            </Link>
             <button ref={toggleRef} type="button" id="mb" aria-label="Menu" aria-expanded={open} aria-controls="mm" className="mbtn menu-toggle" onClick={() => setOpen(true)}>
               <span />
               <span />

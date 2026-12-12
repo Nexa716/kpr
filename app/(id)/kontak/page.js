@@ -1,13 +1,14 @@
 import Image from "next/image";
+import LocationSection from "@/components/LocationSection";
 import JsonLd from "@/components/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
   title: "Kontak & Alamat | CV. Karya Putra Ragil Madiun",
-  description: "Hubungi CV. Karya Putra Ragil di Jl. Raya Blimbing – Tileng, Dagangan, Madiun. WhatsApp +62 851 5677 8896. Buka setiap hari 07.00–16.00 WIB.",
+  description: "Hubungi kontraktor dan fabrikasi di Madiun, Jawa Timur: CV. Karya Putra Ragil. Kirim pesan lewat WhatsApp atau buka lokasi kami di Google Maps.",
   ogTitle: "Kontak & Alamat | CV. Karya Putra Ragil Madiun",
-  ogDescription: "Hubungi CV. Karya Putra Ragil di Jl. Raya Blimbing – Tileng, Dagangan, Madiun. WhatsApp +62 851 5677 8896. Buka setiap hari 07.00–16.00 WIB.",
+  ogDescription: "Hubungi kontraktor dan fabrikasi di Madiun, Jawa Timur: CV. Karya Putra Ragil. Kirim pesan lewat WhatsApp atau buka lokasi kami di Google Maps.",
   locale: "id_ID",
   path: "/kontak",
   alternates: { id: "/kontak", en: "/en/contact", "x-default": "/kontak" },
@@ -23,12 +24,12 @@ const schema = {
 export default function ContactPage() {
   return (
     <>
-      <JsonLd data={breadcrumbSchema("id", 5)} />
+      <JsonLd data={breadcrumbSchema("id", 6)} />
       <JsonLd data={schema} />
       <main>
         <section className="hero-sub">
           <div className="bg">
-            <Image src="/images/00f95fcb-2218-4a40-adce-4ae30716a14c.jpg" alt="" loading="eager" width={716} height={716} sizes="(max-width: 767px) 100vw, 50vw" />
+            <Image src="/images/00f95fcb-2218-4a40-adce-4ae30716a14c.jpg" alt="Pagar besi hunian hitam dengan hiasan emas dan pilar batu" loading="eager" width={716} height={716} sizes="(max-width: 767px) 100vw, 50vw" />
           </div>
           <div className="wrap relative">
             <p className="kicker reveal">Kontak</p>
@@ -42,16 +43,8 @@ export default function ContactPage() {
         </section>
         <section className="sec">
           <div className="wrap grid lg:grid-cols-12 gap-12">
-            <div className="lg:col-span-6 reveal">
+            <div className="lg:col-span-8 reveal">
               <dl className="legal" style={{ "--x": "0" }}>
-                <div>
-                  <dt>Alamat kantor</dt>
-                  <dd>Jl. Raya Blimbing – Tileng, Tileng, Kec. Dagangan, Kabupaten Madiun, Jawa Timur 63174, Indonesia</dd>
-                </div>
-                <div>
-                  <dt>Jam operasional</dt>
-                  <dd>Setiap hari, 07.00–16.00 WIB</dd>
-                </div>
                 <div>
                   <dt>WhatsApp admin</dt>
                   <dd>
@@ -69,11 +62,9 @@ export default function ContactPage() {
               </dl>
               <a href="https://wa.me/6285156778896?text=Halo%2C%20saya%20ingin%20berdiskusi%20dengan%20Karya%20Putra%20Ragil." className="btn btn-cu mt-10">Chat via WhatsApp →</a>
             </div>
-            <div className="lg:col-span-6 reveal border hair overflow-hidden" style={{ minHeight: "380px" }}>
-              <iframe title="Map" src="https://www.google.com/maps?q=Tileng,+Dagangan,+Madiun&output=embed" loading="lazy" style={{ width: "100%", height: "100%", minHeight: "380px", border: "0", filter: "grayscale(1) invert(.92) contrast(.85)" }} />
-            </div>
           </div>
         </section>
+        <LocationSection lang="id" />
       </main>
     </>
   );

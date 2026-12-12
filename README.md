@@ -14,6 +14,8 @@ npm run dev
 | What | File |
 |---|---|
 | Menu, footer and call-to-action text | `lib/site.js` |
+| Street address, opening hours, Google Maps link (empty = hidden) | `lib/business.js` |
+| Form endpoint and destination email (empty endpoint = simulated, nothing stored) | `lib/form.js` |
 | FAQ (visible text and structured data) | `lib/faq.js` |
 | Business structured data | `lib/schema.js` |
 | Production domain (canonical URLs, sitemap) | `lib/seo.js` |

@@ -3,13 +3,13 @@
 const FACTS = {
   id: [
     ["Berdiri di Madiun", "Sejak 2015"],
-    ["Bidang usaha berjalan", "4 unit aktif"],
+    ["Bidang usaha berjalan", "6 unit aktif"],
     ["Nomor Induk Berusaha", "1239000211793"],
     ["Klien yang dilayani", "Pemerintah, swasta & perorangan"],
   ],
   en: [
     ["Established in Madiun", "Since 2015"],
-    ["Business lines running", "4 active units"],
+    ["Business lines running", "6 active units"],
     ["Business ID number (NIB)", "1239000211793"],
     ["Clients we work for", "Government, private & individual"],
   ],

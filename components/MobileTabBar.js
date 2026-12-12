@@ -11,7 +11,7 @@ const LABELS = {
 };
 
 // Indexes into ROUTES; "About" lives in the drawer menu.
-const TABS = [0, 2, 3, 4, 5];
+const TABS = [0, 2, 3, 4, 6];
 
 export default function MobileTabBar({ lang }) {
   const pathname = usePathname();
