@@ -1,4 +1,5 @@
 import Image from "next/image";
+import AboutStory from "@/components/AboutStory";
 import CtaSection from "@/components/CtaSection";
 import JsonLd from "@/components/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
@@ -26,30 +27,14 @@ export default function AboutEnPage() {
           <div className="wrap relative">
             <p className="kicker reveal">About Us</p>
             <h1 className="mt-6 max-w-4xl reveal">
-              {"A company built "}
-              <em>steadily, carefully</em>
-              {" and responsibly."}
+              {"A business entity designed on a foundation of "}
+              <em>integrated services</em>
+              {" (end-to-end execution)."}
             </h1>
             <p className="mute mt-6 max-w-2xl text-lg reveal">Since 2015 we have grown from construction and metal fabrication into a group with several lines of business.</p>
           </div>
         </section>
-        <section className="sec">
-          <div className="wrap grid lg:grid-cols-12 gap-12 items-center">
-            <div className="lg:col-span-5 reveal">
-              <p className="text-xl ">CV. Karya Putra Ragil is the successor to PT. Karya Putra Ragil. We were established on 19 September 2015 and are headquartered in Madiun, East Java.</p>
-              <p className="mute mt-6">We deliver construction projects from planning through execution, for both buildings and civil works. Our responsibility does not end at handover.</p>
-              <p className="mute mt-6">We work alongside material suppliers, subcontractors, banks and clients. These partnerships are what allow us to keep growing.</p>
-            </div>
-            <div className="lg:col-span-6 lg:col-start-7 asym reveal">
-              <div className="photo asym-a aspect-[4/5]">
-                <Image src="/images/aa82cfa7-12a9-4bbf-9150-cda609366d8f.jpg" alt="Custom steel gate with wayang gunungan ornaments" loading="lazy" width={1024} height={768} sizes="(max-width: 767px) 100vw, 50vw" />
-              </div>
-              <div className="photo asym-b aspect-square">
-                <Image src="/images/27f67b10-2590-4507-b476-5b2c6f15793a.jpg" alt="Steel frames and hollow sections in a metal fabrication workshop" loading="lazy" width={2560} height={1438} sizes="(max-width: 767px) 100vw, 50vw" />
-              </div>
-            </div>
-          </div>
-        </section>
+        <AboutStory lang="en" />
         <section className="light sec">
           <div className="wrap grid lg:grid-cols-12 gap-12">
             <div className="lg:col-span-5 reveal">

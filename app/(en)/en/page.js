@@ -32,32 +32,30 @@ export default function HomeEnPage() {
             </p>
             <h1 className="mt-6 max-w-4xl hero-title" data-lines="">
               <span className="ln">
-                <span style={{ transitionDelay: "0.15s" }}>Built</span>
+                <span style={{ transitionDelay: "0.15s" }}>{"Building"}</span>
               </span>
               {" "}
               <span className="ln">
-                <span style={{ transitionDelay: "0.24s" }}>with</span>
+                <span style={{ transitionDelay: "0.24s" }}>{"with"}</span>
               </span>
               {" "}
               <span className="ln">
-                <span style={{ transitionDelay: "0.33s" }}>precision.</span>
+                <span style={{ transitionDelay: "0.33s" }}>{"precision,"}</span>
               </span>
               {" "}
               <span className="ln">
-                <span style={{ transitionDelay: "0.42s" }}>
-                  <em>Grown</em>
-                </span>
+                <span style={{ transitionDelay: "0.42s" }}><em>synergy</em></span>
               </span>
               {" "}
               <span className="ln">
-                <span style={{ transitionDelay: "0.51s" }}>through</span>
+                <span style={{ transitionDelay: "0.51s" }}>{"in"}</span>
               </span>
               {" "}
               <span className="ln">
-                <span style={{ transitionDelay: "0.60s" }}>partnership.</span>
+                <span style={{ transitionDelay: "0.60s" }}>{"expansion."}</span>
               </span>
             </h1>
-            <p className="mt-8 max-w-xl text-lg reveal">A business group rooted in construction and metal fabrication, now expanding into trading, food and travel.</p>
+            <p className="mt-8 max-w-xl text-lg reveal">Firmly rooted in construction and metal fabrication, now expanding into trading, culinary, tour and travel.</p>
             <div className="hero-cta mt-10 flex flex-wrap gap-3 reveal">
               <Link href="/en/business-units" className="btn btn-cu">Explore Business Units →</Link>
               <Link href="/en/investors" className="btn btn-line">For Investors</Link>
@@ -74,13 +72,13 @@ export default function HomeEnPage() {
             <div className="lg:col-span-5 reveal">
               <p className="kicker">About Us</p>
               <h2 className="mt-5">
-                {"It began in a welding workshop. "}
-                <em>It grew</em>
-                {" into a group."}
+                {"Started as a welding workshop. "}
+                <em>Expanded</em>
+                {" into a multi-sector company."}
               </h2>
             </div>
             <div className="lg:col-span-6 lg:col-start-7 reveal">
-              <p className="text-lg">CV. Karya Putra Ragil was established on 19 September 2015 in Madiun, East Java, as the successor to PT. Karya Putra Ragil.</p>
+              <p className="text-lg">CV. Karya Putra Ragil, a company established on 19 September 2015 and headquartered in Madiun, East Java.</p>
               <p className="mute mt-5">We serve government, private-sector and individual clients. Our foundation is simple: disciplined operations, careful risk management and partnerships we take seriously.</p>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-10">
                 <div className="border-t hair pt-5">
@@ -106,9 +104,9 @@ export default function HomeEnPage() {
               <div>
                 <p className="kicker ukick">Business Units</p>
                 <h2 className="mt-5">
-                  {"One group, "}
-                  <em>six fields</em>
-                  {" that strengthen each other."}
+                  {"One integrated business group with "}
+                  <em>business pillars</em>
+                  {" that work in synergy."}
                 </h2>
               </div>
               <div className="uhead-r">

@@ -1,8 +1,8 @@
 // Trust strip in the phone hero. Every figure comes from the site's own content:
-// founding year, the six active units, and the registered business number (NIB).
+// founding year, the seven operating units, and the registered business number (NIB).
 const FACTS = {
-  id: [["2015", "Berdiri sejak"], ["6", "Unit usaha aktif"], ["NIB", "Terdaftar resmi"]],
-  en: [["2015", "Established"], ["6", "Active units"], ["NIB", "Registered business"]],
+  id: [["2015", "Berdiri sejak"], ["7", "Unit beroperasi"], ["NIB", "Terdaftar resmi"]],
+  en: [["2015", "Established"], ["7", "Operating units"], ["NIB", "Registered business"]],
 };
 
 export default function HeroFacts({ lang }) {

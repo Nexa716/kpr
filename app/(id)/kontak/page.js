@@ -1,5 +1,6 @@
 import Image from "next/image";
 import LocationSection from "@/components/LocationSection";
+import ContactDetails from "@/components/ContactDetails";
 import JsonLd from "@/components/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/metadata";
@@ -44,22 +45,7 @@ export default function ContactPage() {
         <section className="sec">
           <div className="wrap grid lg:grid-cols-12 gap-12">
             <div className="lg:col-span-8 reveal">
-              <dl className="legal" style={{ "--x": "0" }}>
-                <div>
-                  <dt>WhatsApp admin</dt>
-                  <dd>
-                    <a className="cu" href="https://wa.me/6285156778896">+62 851 5677 8896</a>
-                    <br />
-                    <a className="cu" href="https://wa.me/4917694859097">+49 176 94859097</a>
-                  </dd>
-                </div>
-                <div>
-                  <dt>Email</dt>
-                  <dd>
-                    <span className="ph" data-nosnippet="">alamat email resmi</span>
-                  </dd>
-                </div>
-              </dl>
+              <ContactDetails lang="id" />
               <a href="https://wa.me/6285156778896?text=Halo%2C%20saya%20ingin%20berdiskusi%20dengan%20Karya%20Putra%20Ragil." className="btn btn-cu mt-10">Chat via WhatsApp →</a>
             </div>
           </div>

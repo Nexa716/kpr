@@ -32,32 +32,30 @@ export default function HomePage() {
             </p>
             <h1 className="mt-6 max-w-4xl hero-title" data-lines="">
               <span className="ln">
-                <span style={{ transitionDelay: "0.15s" }}>Membangun</span>
+                <span style={{ transitionDelay: "0.15s" }}>{"Membangun"}</span>
               </span>
               {" "}
               <span className="ln">
-                <span style={{ transitionDelay: "0.24s" }}>dengan</span>
+                <span style={{ transitionDelay: "0.24s" }}>{"dengan"}</span>
               </span>
               {" "}
               <span className="ln">
-                <span style={{ transitionDelay: "0.33s" }}>presisi.</span>
+                <span style={{ transitionDelay: "0.33s" }}>{"presisi,"}</span>
               </span>
               {" "}
               <span className="ln">
-                <span style={{ transitionDelay: "0.42s" }}>
-                  <em>Tumbuh</em>
-                </span>
+                <span style={{ transitionDelay: "0.42s" }}><em>sinergi</em></span>
               </span>
               {" "}
               <span className="ln">
-                <span style={{ transitionDelay: "0.51s" }}>lewat</span>
+                <span style={{ transitionDelay: "0.51s" }}>{"dalam"}</span>
               </span>
               {" "}
               <span className="ln">
-                <span style={{ transitionDelay: "0.60s" }}>kemitraan.</span>
+                <span style={{ transitionDelay: "0.60s" }}>{"ekspansi."}</span>
               </span>
             </h1>
-            <p className="mt-8 max-w-xl text-lg reveal">Grup usaha yang berakar di konstruksi dan fabrikasi logam, kini berkembang ke perdagangan, kuliner, dan perjalanan.</p>
+            <p className="mt-8 max-w-xl text-lg reveal">Berakar kuat pada sektor konstruksi dan fabrikasi logam, kini berekspansi ke bidang perdagangan, kuliner, tour dan travel.</p>
             <div className="hero-cta mt-10 flex flex-wrap gap-3 reveal">
               <Link href="/unit-usaha" className="btn btn-cu">Lihat Unit Usaha →</Link>
               <Link href="/investor" className="btn btn-line">Untuk Investor</Link>
@@ -75,12 +73,12 @@ export default function HomePage() {
               <p className="kicker">Tentang Kami</p>
               <h2 className="mt-5">
                 {"Berawal dari bengkel las. "}
-                <em>Bertumbuh</em>
-                {" menjadi grup usaha."}
+                <em>Berekspansi</em>
+                {" menjadi perusahaan multi-sektor."}
               </h2>
             </div>
             <div className="lg:col-span-6 lg:col-start-7 reveal">
-              <p className="text-lg">CV. Karya Putra Ragil berdiri pada 19 September 2015 di Madiun, Jawa Timur, sebagai pengembangan dari PT. Karya Putra Ragil.</p>
+              <p className="text-lg">CV. Karya Putra Ragil, perusahaan yang didirikan pada 19 September 2015 dan berkantor pusat di Madiun, Jawa Timur.</p>
               <p className="mute mt-5">Kami bekerja untuk klien pemerintah, swasta, dan perorangan. Fondasi kami sederhana: manajemen operasional yang tertib, pengelolaan risiko yang hati-hati, dan kemitraan yang dijaga dengan baik.</p>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-10">
                 <div className="border-t hair pt-5">
@@ -106,9 +104,9 @@ export default function HomePage() {
               <div>
                 <p className="kicker ukick">Unit Usaha</p>
                 <h2 className="mt-5">
-                  {"Satu grup, "}
-                  <em>enam bidang</em>
-                  {" yang saling menguatkan."}
+                  {"Satu grup usaha terintegrasi dengan "}
+                  <em>pilar bisnis</em>
+                  {" yang saling bersinergi."}
                 </h2>
               </div>
               <div className="uhead-r">

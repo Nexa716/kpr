@@ -27,8 +27,8 @@ export default function BusinessUnitsEnPage() {
           <div className="wrap relative">
             <p className="kicker reveal">Business Units</p>
             <h1 className="mt-6 max-w-4xl reveal">
-              {"Several businesses. "}
-              <em>One standard of work.</em>
+              {"A multi-sector company with "}
+              <em>integrated business pillars.</em>
             </h1>
             <p className="mute mt-6 max-w-2xl text-lg reveal">From construction and fabrication to materials trading, every KPR unit complements the others within one business ecosystem.</p>
           </div>
@@ -51,7 +51,7 @@ export default function BusinessUnitsEnPage() {
                 <div className="ucard-body">
                   <div className="ucard-top">
                     <span className="unum">01</span>
-                    <span className="ubadge ubadge-ok">Active</span>
+                    <span className="ubadge ubadge-ok">Operating</span>
                   </div>
                   <h3 className="uname">{"Construction & Civil"}</h3>
                   <p className="udesc">From planning to handover: buildings, homes, and civil works for government, private, and individual clients.</p>
@@ -83,7 +83,7 @@ export default function BusinessUnitsEnPage() {
                 <div className="ucard-body">
                   <div className="ucard-top">
                     <span className="unum">02</span>
-                    <span className="ubadge ubadge-ok">Active</span>
+                    <span className="ubadge ubadge-ok">Operating</span>
                   </div>
                   <h3 className="uname">{"Welding & Metal Fabrication"}</h3>
                   <p className="udesc">Steel frames, canopies, fences, and metal or aluminium products, built precisely to your drawings and needs.</p>
@@ -114,7 +114,7 @@ export default function BusinessUnitsEnPage() {
                 <div className="ucard-body">
                   <div className="ucard-top">
                     <span className="unum">03</span>
-                    <span className="ubadge ubadge-ok">Active</span>
+                    <span className="ubadge ubadge-ok">Operating</span>
                   </div>
                   <h3 className="uname">{"Mechanical & Electrical"}</h3>
                   <p className="udesc">Installation, maintenance, and repair of mechanical and electrical systems for buildings and industry, keeping operations running.</p>
@@ -146,7 +146,7 @@ export default function BusinessUnitsEnPage() {
                 <div className="ucard-body">
                   <div className="ucard-top">
                     <span className="unum">04</span>
-                    <span className="ubadge ubadge-ok">Active</span>
+                    <span className="ubadge ubadge-ok">Operating</span>
                   </div>
                   <h3 className="uname">{"Trading, Supplier & Equipment Rental"}</h3>
                   <p className="udesc">Building materials for large projects and everyday needs, plus construction equipment rental.</p>
@@ -178,10 +178,10 @@ export default function BusinessUnitsEnPage() {
                 <div className="ucard-body">
                   <div className="ucard-top">
                     <span className="unum">05</span>
-                    <span className="ubadge ubadge-ok">Active</span>
+                    <span className="ubadge ubadge-ok">Operating</span>
                   </div>
                   <h3 className="uname">{"Food & Beverage"}</h3>
-                  <p className="udesc">A culinary unit that complements our food supply trade.</p>
+                  <p className="udesc">The umbrella for our food and beverage stalls and shops.</p>
                   <ul className="ulist">
                     <li>Food ingredient trading</li>
                     <li>Culinary ventures</li>
@@ -207,10 +207,38 @@ export default function BusinessUnitsEnPage() {
                 <div className="ucard-body">
                   <div className="ucard-top">
                     <span className="unum">06</span>
-                    <span className="ubadge ubadge-ok">Active</span>
+                    <span className="ubadge ubadge-ok">Operating</span>
                   </div>
-                  <h3 className="uname">{"Tour & Travel (Rental & Charter)"}</h3>
-                  <p className="udesc">Rental, charter and tour travel services.</p>
+                  <h3 className="uname">{"Tour & Travel"}</h3>
+                  <p className="udesc">Tour and travel services.</p>
+                  <ul className="ulist" />
+                  <span className="umore">
+                    {"View details "}
+                    <i>→</i>
+                  </span>
+                  <span className="uarrow">→</span>
+                </div>
+                <div className="uphoto">
+                  <Image src="/images/cf6563f7-cfe0-420e-aeac-15ae6b12132d.jpg" alt="Tall steel gate frame against the sky and a palm tree" loading="lazy" width={819} height={1024} sizes="(max-width: 767px) 100vw, 50vw" />
+                </div>
+                <span className="ubar" aria-hidden="true" />
+              </Link>
+              <Link id="rental" style={{ scrollMarginTop: "6rem" }} href="/en/contact" className="ucard ucard-lg reveal">
+                <div className="ucard-ico">
+                  <svg className="uico" viewBox="0 0 48 48" fill="none" stroke="#1A1A1A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d="M6 34v-8l5-10h22l7 10h2v8H6z" />
+                    <path d="M12 26h24" />
+                    <circle cx="14" cy="36" r="4" stroke="#DD611F" />
+                    <circle cx="34" cy="36" r="4" stroke="#DD611F" />
+                  </svg>
+                </div>
+                <div className="ucard-body">
+                  <div className="ucard-top">
+                    <span className="unum">07</span>
+                    <span className="ubadge ubadge-ok">Operating</span>
+                  </div>
+                  <h3 className="uname">{"Rental & Charter"}</h3>
+                  <p className="udesc">Rental and charter services.</p>
                   <ul className="ulist" />
                   <span className="umore">
                     {"View details "}

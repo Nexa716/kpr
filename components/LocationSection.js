@@ -17,8 +17,7 @@ export default function LocationSection({ lang }) {
           <div className="loc-card reveal">
             <span className="loc-ico"><Pin /></span>
             <h3>CV. Karya Putra Ragil</h3>
-            <p>{BUSINESS.region[lang]}</p>
-            {BUSINESS.streetAddress && <p>{BUSINESS.streetAddress}</p>}
+            <p>{BUSINESS.streetAddress || BUSINESS.region[lang]}</p>
             {BUSINESS.openingHours[lang] && <p>{BUSINESS.openingHours[lang]}</p>}
             <a className="btn btn-cu" href={BUSINESS.mapsUrl} target="_blank" rel="noopener noreferrer">{t.open}</a>
           </div>

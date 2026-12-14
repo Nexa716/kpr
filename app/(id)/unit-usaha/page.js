@@ -27,8 +27,8 @@ export default function BusinessUnitsPage() {
           <div className="wrap relative">
             <p className="kicker reveal">Unit Usaha</p>
             <h1 className="mt-6 max-w-4xl reveal">
-              {"Beberapa bidang usaha, "}
-              <em>satu standar kerja.</em>
+              {"Perusahaan multi-sektor dengan "}
+              <em>pilar bisnis yang terintegrasi.</em>
             </h1>
             <p className="mute mt-6 max-w-2xl text-lg reveal">Dari konstruksi dan fabrikasi hingga perdagangan material, setiap unit KPR saling melengkapi dalam satu ekosistem usaha.</p>
           </div>
@@ -51,7 +51,7 @@ export default function BusinessUnitsPage() {
                 <div className="ucard-body">
                   <div className="ucard-top">
                     <span className="unum">01</span>
-                    <span className="ubadge ubadge-ok">Aktif</span>
+                    <span className="ubadge ubadge-ok">Beroperasi</span>
                   </div>
                   <h3 className="uname">{"Konstruksi & Sipil"}</h3>
                   <p className="udesc">Dari perencanaan hingga serah terima: bangunan gedung, rumah, dan pekerjaan sipil untuk instansi pemerintah, swasta, maupun perorangan.</p>
@@ -83,7 +83,7 @@ export default function BusinessUnitsPage() {
                 <div className="ucard-body">
                   <div className="ucard-top">
                     <span className="unum">02</span>
-                    <span className="ubadge ubadge-ok">Aktif</span>
+                    <span className="ubadge ubadge-ok">Beroperasi</span>
                   </div>
                   <h3 className="uname">{"Pengelasan & Fabrikasi Logam"}</h3>
                   <p className="udesc">Rangka baja, kanopi, pagar, dan produk logam atau aluminium, dikerjakan presisi sesuai gambar dan kebutuhan Anda.</p>
@@ -114,7 +114,7 @@ export default function BusinessUnitsPage() {
                 <div className="ucard-body">
                   <div className="ucard-top">
                     <span className="unum">03</span>
-                    <span className="ubadge ubadge-ok">Aktif</span>
+                    <span className="ubadge ubadge-ok">Beroperasi</span>
                   </div>
                   <h3 className="uname">{"Mekanikal & Elektrikal"}</h3>
                   <p className="udesc">Instalasi, perawatan, dan perbaikan sistem mekanikal-elektrikal untuk gedung dan industri, supaya operasional tetap berjalan.</p>
@@ -146,7 +146,7 @@ export default function BusinessUnitsPage() {
                 <div className="ucard-body">
                   <div className="ucard-top">
                     <span className="unum">04</span>
-                    <span className="ubadge ubadge-ok">Aktif</span>
+                    <span className="ubadge ubadge-ok">Beroperasi</span>
                   </div>
                   <h3 className="uname">{"Perdagangan, Supplier & Sewa Alat"}</h3>
                   <p className="udesc">Material bangunan untuk proyek besar maupun kebutuhan sehari-hari, serta persewaan alat bangunan.</p>
@@ -178,10 +178,10 @@ export default function BusinessUnitsPage() {
                 <div className="ucard-body">
                   <div className="ucard-top">
                     <span className="unum">05</span>
-                    <span className="ubadge ubadge-ok">Aktif</span>
+                    <span className="ubadge ubadge-ok">Beroperasi</span>
                   </div>
                   <h3 className="uname">{"Food & Beverage"}</h3>
-                  <p className="udesc">Unit kuliner yang melengkapi perdagangan bahan makanan kami.</p>
+                  <p className="udesc">Payung usaha untuk warung serta toko makanan dan minuman.</p>
                   <ul className="ulist">
                     <li>Perdagangan bahan makanan</li>
                     <li>Usaha kuliner</li>
@@ -207,10 +207,38 @@ export default function BusinessUnitsPage() {
                 <div className="ucard-body">
                   <div className="ucard-top">
                     <span className="unum">06</span>
-                    <span className="ubadge ubadge-ok">Aktif</span>
+                    <span className="ubadge ubadge-ok">Beroperasi</span>
                   </div>
-                  <h3 className="uname">{"Tour & Travel (Rental & Carter)"}</h3>
-                  <p className="udesc">Layanan rental, carter, dan perjalanan wisata.</p>
+                  <h3 className="uname">{"Tour & Travel"}</h3>
+                  <p className="udesc">Layanan perjalanan wisata.</p>
+                  <ul className="ulist" />
+                  <span className="umore">
+                    {"Lihat detail "}
+                    <i>→</i>
+                  </span>
+                  <span className="uarrow">→</span>
+                </div>
+                <div className="uphoto">
+                  <Image src="/images/cf6563f7-cfe0-420e-aeac-15ae6b12132d.jpg" alt="Rangka pagar besi tinggi dengan latar langit dan pohon kelapa" loading="lazy" width={819} height={1024} sizes="(max-width: 767px) 100vw, 50vw" />
+                </div>
+                <span className="ubar" aria-hidden="true" />
+              </Link>
+              <Link id="rental" style={{ scrollMarginTop: "6rem" }} href="/kontak" className="ucard ucard-lg reveal">
+                <div className="ucard-ico">
+                  <svg className="uico" viewBox="0 0 48 48" fill="none" stroke="#1A1A1A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d="M6 34v-8l5-10h22l7 10h2v8H6z" />
+                    <path d="M12 26h24" />
+                    <circle cx="14" cy="36" r="4" stroke="#DD611F" />
+                    <circle cx="34" cy="36" r="4" stroke="#DD611F" />
+                  </svg>
+                </div>
+                <div className="ucard-body">
+                  <div className="ucard-top">
+                    <span className="unum">07</span>
+                    <span className="ubadge ubadge-ok">Beroperasi</span>
+                  </div>
+                  <h3 className="uname">{"Rental & Carter"}</h3>
+                  <p className="udesc">Layanan rental dan carter.</p>
                   <ul className="ulist" />
                   <span className="umore">
                     {"Lihat detail "}

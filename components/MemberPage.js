@@ -13,7 +13,7 @@ const COPY = {
     stepsKicker: "Cara bergabung", stepsTitle: "Tiga langkah sederhana.",
     steps: [["Daftar", "Isi formulir pendaftaran di halaman ini."], ["Dihubungi tim kami", "Tim kami menghubungi Anda untuk menjelaskan detailnya."], ["Mulai bergabung", "Setelah sepakat, Anda mulai bergabung bersama kami."]],
     perksKicker: "Manfaat", perksTitle: "Yang Anda dapatkan.",
-    perks: [["Akses informasi usaha", "Informasi tentang unit usaha dan layanan yang kami jalankan."], ["Dukungan dari tim", "Tim kami membantu menjawab pertanyaan Anda."], ["Peluang berkembang bersama", "Kesempatan tumbuh bersama grup usaha kami."]],
+    perks: [["Member: potongan harga", "Harga khusus member, berbeda dengan konsumen umum."], ["Member: kesempatan hadiah", "Berkesempatan mendapat hadiah dari total pembelian Anda."], ["Afiliator: memasarkan", "Bergabung memasarkan produk dan layanan yang kami jual."], ["Afiliator: penghasilan", "Mendapat penghasilan dari barang yang Anda jual, seperti program afiliasi pada umumnya."]],
     note: "Skema dan manfaat lengkap dijelaskan tim kami setelah pendaftaran.",
   },
   en: {
@@ -24,12 +24,12 @@ const COPY = {
     stepsKicker: "How to join", stepsTitle: "Three simple steps.",
     steps: [["Register", "Fill in the registration form on this page."], ["Our team contacts you", "We get in touch to explain the details."], ["Start joining", "Once agreed, you start working with us."]],
     perksKicker: "Benefits", perksTitle: "What you get.",
-    perks: [["Access to business information", "Information about the business units and services we run."], ["Support from our team", "Our team helps answer your questions."], ["Room to grow together", "A chance to grow alongside our business group."]],
+    perks: [["Member: discounts", "Member pricing that differs from the public price."], ["Member: rewards", "A chance to win rewards based on your total purchases."], ["Affiliate: promote", "Join in marketing the products and services we sell."], ["Affiliate: earn", "Earn from the items you sell, as in a typical affiliate programme."]],
     note: "Full scheme and benefits are explained by our team after registration.",
   },
 };
 
-function Cards({ kicker, title, items, children }) {
+function Cards({ kicker, title, items, grid = "", children }) {
   return (
     <section className="sec">
       <div className="wrap">
@@ -37,7 +37,7 @@ function Cards({ kicker, title, items, children }) {
           <p className="kicker ukick">{kicker}</p>
           <h2 className="mt-5">{title}</h2>
         </div>
-        <div className="ugrid icards">
+        <div className={`ugrid icards ${grid}`}>
           {items.map(([name, text], i) => (
             <div key={name} className="ucard reveal">
               <div className="ucard-body">
@@ -75,7 +75,7 @@ export default function MemberPage({ lang }) {
           </div>
         </section>
         <Cards kicker={c.stepsKicker} title={c.stepsTitle} items={c.steps} />
-        <Cards kicker={c.perksKicker} title={c.perksTitle} items={c.perks}>
+        <Cards kicker={c.perksKicker} title={c.perksTitle} items={c.perks} grid="perks2">
           <p className="mt-8 reveal">{c.note}</p>
         </Cards>
         <FormSection kind="member" lang={lang} />

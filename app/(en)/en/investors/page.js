@@ -28,11 +28,10 @@ export default function InvestorsEnPage() {
           <div className="wrap relative">
             <p className="kicker reveal">{"Investors & Partnerships"}</p>
             <h1 className="mt-6 max-w-4xl reveal">
-              {"Grow with us, "}
-              <em>create jobs</em>
-              {" along the way."}
+              {"Driving sustainable growth, "}
+              <em>creating long-term value.</em>
             </h1>
-            <p className="mute mt-6 max-w-2xl text-lg reveal">We are looking for partners who want to help scale our business units and create new employment opportunities.</p>
+            <p className="mute mt-6 max-w-2xl text-lg reveal">We are opening strategic partnership opportunities to accelerate our expansion.</p>
           </div>
         </section>
         <section className="ifacts">
@@ -43,7 +42,7 @@ export default function InvestorsEnPage() {
                 <span className="ifact-l">Established</span>
               </div>
               <div className="ifact reveal">
-                <span className="ifact-n">6</span>
+                <span className="ifact-n">7</span>
                 <span className="ifact-l">Business units</span>
               </div>
               <div className="ifact reveal">
@@ -148,7 +147,7 @@ export default function InvestorsEnPage() {
                 <span className="itl-dot" />
                 <p className="itl-k">2015</p>
                 <h3 className="itl-t">Founded</h3>
-                <p className="itl-d">Established as the successor to PT. Karya Putra Ragil in Madiun.</p>
+                <p className="itl-d">Established on 19 September 2015, headquartered in Madiun.</p>
               </li>
               <li className="itl-i reveal">
                 <span className="itl-dot" />
@@ -165,7 +164,7 @@ export default function InvestorsEnPage() {
               <li className="itl-i reveal">
                 <span className="itl-dot" />
                 <p className="itl-k">Today</p>
-                <h3 className="itl-t">{"Tour & Travel (Rental & Charter)"}</h3>
+                <h3 className="itl-t">{"Tour & Travel, Rental & Charter"}</h3>
                 <p className="itl-d">Rental, charter and tour travel services.</p>
               </li>
               <li className="itl-i reveal">

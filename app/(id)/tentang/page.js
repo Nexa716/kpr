@@ -1,4 +1,5 @@
 import Image from "next/image";
+import AboutStory from "@/components/AboutStory";
 import CtaSection from "@/components/CtaSection";
 import JsonLd from "@/components/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
@@ -26,30 +27,14 @@ export default function AboutPage() {
           <div className="wrap relative">
             <p className="kicker reveal">Tentang Kami</p>
             <h1 className="mt-6 max-w-4xl reveal">
-              {"Perusahaan yang dibangun "}
-              <em>pelan, tertib,</em>
-              {" dan bertanggung jawab."}
+              {"Entitas bisnis yang dirancang di atas fondasi "}
+              <em>layanan terintegrasi</em>
+              {" (end-to-end execution)."}
             </h1>
             <p className="mute mt-6 max-w-2xl text-lg reveal">Sejak 2015 kami tumbuh dari pekerjaan konstruksi dan fabrikasi logam menjadi grup usaha dengan beberapa bidang.</p>
           </div>
         </section>
-        <section className="sec">
-          <div className="wrap grid lg:grid-cols-12 gap-12 items-center">
-            <div className="lg:col-span-5 reveal">
-              <p className="text-xl ">CV. Karya Putra Ragil adalah pengembangan dari PT. Karya Putra Ragil. Kami berdiri pada 19 September 2015 dan berkantor pusat di Madiun, Jawa Timur.</p>
-              <p className="mute mt-6">Kami menerima pekerjaan konstruksi dari perencanaan sampai pelaksanaan, untuk bangunan gedung maupun sipil. Tanggung jawab kami tidak berhenti saat serah terima.</p>
-              <p className="mute mt-6">Kami bekerja bersama pemasok material, sub-kontraktor, perbankan, dan klien. Kemitraan ini yang memungkinkan kami terus berkembang.</p>
-            </div>
-            <div className="lg:col-span-6 lg:col-start-7 asym reveal">
-              <div className="photo asym-a aspect-[4/5]">
-                <Image src="/images/aa82cfa7-12a9-4bbf-9150-cda609366d8f.jpg" alt="Pagar besi custom dengan ornamen gunungan wayang" loading="lazy" width={1024} height={768} sizes="(max-width: 767px) 100vw, 50vw" />
-              </div>
-              <div className="photo asym-b aspect-square">
-                <Image src="/images/27f67b10-2590-4507-b476-5b2c6f15793a.jpg" alt="Rangka dan besi hollow di workshop fabrikasi logam" loading="lazy" width={2560} height={1438} sizes="(max-width: 767px) 100vw, 50vw" />
-              </div>
-            </div>
-          </div>
-        </section>
+        <AboutStory lang="id" />
         <section className="light sec">
           <div className="wrap grid lg:grid-cols-12 gap-12">
             <div className="lg:col-span-5 reveal">

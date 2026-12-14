@@ -28,10 +28,10 @@ export default function InvestorsPage() {
           <div className="wrap relative">
             <p className="kicker reveal">{"Investor & Kemitraan"}</p>
             <h1 className="mt-6 max-w-4xl reveal">
-              {"Tumbuh bersama, "}
-              <em>membuka lapangan kerja.</em>
+              {"Mendorong pertumbuhan berkelanjutan, "}
+              <em>menciptakan nilai jangka panjang.</em>
             </h1>
-            <p className="mute mt-6 max-w-2xl text-lg reveal">Kami mencari mitra yang ingin ikut membesarkan unit-unit usaha kami dan menciptakan peluang kerja baru.</p>
+            <p className="mute mt-6 max-w-2xl text-lg reveal">Kami membuka peluang kemitraan strategis untuk mempercepat ekspansi.</p>
           </div>
         </section>
         <section className="ifacts">
@@ -42,7 +42,7 @@ export default function InvestorsPage() {
                 <span className="ifact-l">Sejak berdiri</span>
               </div>
               <div className="ifact reveal">
-                <span className="ifact-n">6</span>
+                <span className="ifact-n">7</span>
                 <span className="ifact-l">Unit usaha</span>
               </div>
               <div className="ifact reveal">
@@ -147,7 +147,7 @@ export default function InvestorsPage() {
                 <span className="itl-dot" />
                 <p className="itl-k">2015</p>
                 <h3 className="itl-t">Berdiri</h3>
-                <p className="itl-d">Pengembangan dari PT. Karya Putra Ragil, berkantor di Madiun.</p>
+                <p className="itl-d">Didirikan 19 September 2015, berkantor pusat di Madiun.</p>
               </li>
               <li className="itl-i reveal">
                 <span className="itl-dot" />
@@ -164,7 +164,7 @@ export default function InvestorsPage() {
               <li className="itl-i reveal">
                 <span className="itl-dot" />
                 <p className="itl-k">Saat ini</p>
-                <h3 className="itl-t">{"Tour & Travel (Rental & Carter)"}</h3>
+                <h3 className="itl-t">{"Tour & Travel, Rental & Carter"}</h3>
                 <p className="itl-d">Layanan rental, carter, dan perjalanan wisata.</p>
               </li>
               <li className="itl-i reveal">
@@ -306,7 +306,7 @@ export default function InvestorsPage() {
                     <span className="unum">03</span>
                   </div>
                   <h3 className="uname">Pengembangan unit usaha</h3>
-                  <p className="udesc">{"Ikut membesarkan unit Food & Beverage serta Tour & Travel (Rental & Carter)."}</p>
+                  <p className="udesc">{"Ikut membesarkan unit Food & Beverage Tour & Travel, serta Rental & Carter."}</p>
                 </div>
                 <span className="ubar" aria-hidden="true" />
               </div>
