@@ -26,20 +26,14 @@ export default function ProjectsPage() {
           <div className="wrap relative">
             <p className="kicker reveal">Proyek</p>
             <h1 className="mt-6 max-w-4xl reveal">
-              {"Pekerjaan kami, "}
-              <em>apa adanya.</em>
+              {"Rekam jejak teruji dan "}
+              <em>terdiversifikasi.</em>
             </h1>
-            <p className="mute mt-6 max-w-2xl text-lg reveal">Dokumentasi dari pekerjaan tim kami di lapangan dan di workshop.</p>
+            <p className="mute mt-6 max-w-2xl text-lg reveal">Portofolio Operasional Lintas Sektor</p>
           </div>
         </section>
         <section className="sec">
           <div className="wrap">
-            <div className="mb-12 reveal">
-              <p className="mute text-sm">
-                {"Studi kasus proyek besar beserta nama klien: "}
-                <span className="ph" data-nosnippet="">menunggu data dari perusahaan</span>
-              </p>
-            </div>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-12">
               <figure className="reveal">
                 <div className="photo aspect-[4/5]">
@@ -49,9 +43,6 @@ export default function ProjectsPage() {
                   <span>{"Kanopi & pagar hunian"}</span>
                   <span className="mute">Fabrikasi</span>
                 </figcaption>
-                <p className="text-xs mt-1">
-                  <span className="ph" data-nosnippet="">Lokasi · tahun</span>
-                </p>
               </figure>
               <figure className="reveal">
                 <div className="photo aspect-[4/5]">
@@ -61,9 +52,6 @@ export default function ProjectsPage() {
                   <span>Pagar ornamen motif wayang</span>
                   <span className="mute">Fabrikasi</span>
                 </figcaption>
-                <p className="text-xs mt-1">
-                  <span className="ph" data-nosnippet="">Lokasi · tahun</span>
-                </p>
               </figure>
               <figure className="reveal">
                 <div className="photo aspect-[4/5]">
@@ -73,9 +61,6 @@ export default function ProjectsPage() {
                   <span>Interior ruang komersial</span>
                   <span className="mute">Konstruksi</span>
                 </figcaption>
-                <p className="text-xs mt-1">
-                  <span className="ph" data-nosnippet="">Lokasi · tahun</span>
-                </p>
               </figure>
               <figure className="reveal">
                 <div className="photo aspect-[4/5]">
@@ -85,9 +70,6 @@ export default function ProjectsPage() {
                   <span>Pagar besi custom</span>
                   <span className="mute">Fabrikasi</span>
                 </figcaption>
-                <p className="text-xs mt-1">
-                  <span className="ph" data-nosnippet="">Lokasi · tahun</span>
-                </p>
               </figure>
               <figure className="reveal">
                 <div className="photo aspect-[4/5]">
@@ -97,9 +79,6 @@ export default function ProjectsPage() {
                   <span>Pagar hunian</span>
                   <span className="mute">Fabrikasi</span>
                 </figcaption>
-                <p className="text-xs mt-1">
-                  <span className="ph" data-nosnippet="">Lokasi · tahun</span>
-                </p>
               </figure>
               <figure className="reveal">
                 <div className="photo aspect-[4/5]">
@@ -109,9 +88,6 @@ export default function ProjectsPage() {
                   <span>Armada sewa alat</span>
                   <span className="mute">Sewa alat</span>
                 </figcaption>
-                <p className="text-xs mt-1">
-                  <span className="ph" data-nosnippet="">Lokasi · tahun</span>
-                </p>
               </figure>
               <figure className="reveal">
                 <div className="photo aspect-[4/5]">
@@ -121,9 +97,6 @@ export default function ProjectsPage() {
                   <span>Workshop produksi</span>
                   <span className="mute">Workshop</span>
                 </figcaption>
-                <p className="text-xs mt-1">
-                  <span className="ph" data-nosnippet="">Lokasi · tahun</span>
-                </p>
               </figure>
             </div>
           </div>

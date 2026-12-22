@@ -26,20 +26,14 @@ export default function ProjectsEnPage() {
           <div className="wrap relative">
             <p className="kicker reveal">Projects</p>
             <h1 className="mt-6 max-w-4xl reveal">
-              {"Our work, "}
-              <em>as it stands.</em>
+              {"A proven and "}
+              <em>diversified track record.</em>
             </h1>
-            <p className="mute mt-6 max-w-2xl text-lg reveal">Documentation of our team's work on site and in the workshop.</p>
+            <p className="mute mt-6 max-w-2xl text-lg reveal">Cross-Sector Operational Portfolio</p>
           </div>
         </section>
         <section className="sec">
           <div className="wrap">
-            <div className="mb-12 reveal">
-              <p className="mute text-sm">
-                {"Major project case studies and client names: "}
-                <span className="ph" data-nosnippet="">awaiting company data</span>
-              </p>
-            </div>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-12">
               <figure className="reveal">
                 <div className="photo aspect-[4/5]">
@@ -49,9 +43,6 @@ export default function ProjectsEnPage() {
                   <span>{"Residential canopy & gate"}</span>
                   <span className="mute">Fabrication</span>
                 </figcaption>
-                <p className="text-xs mt-1">
-                  <span className="ph" data-nosnippet="">Location · year</span>
-                </p>
               </figure>
               <figure className="reveal">
                 <div className="photo aspect-[4/5]">
@@ -61,9 +52,6 @@ export default function ProjectsEnPage() {
                   <span>Wayang-motif ornamental gate</span>
                   <span className="mute">Fabrication</span>
                 </figcaption>
-                <p className="text-xs mt-1">
-                  <span className="ph" data-nosnippet="">Location · year</span>
-                </p>
               </figure>
               <figure className="reveal">
                 <div className="photo aspect-[4/5]">
@@ -73,9 +61,6 @@ export default function ProjectsEnPage() {
                   <span>Commercial interior</span>
                   <span className="mute">Construction</span>
                 </figcaption>
-                <p className="text-xs mt-1">
-                  <span className="ph" data-nosnippet="">Location · year</span>
-                </p>
               </figure>
               <figure className="reveal">
                 <div className="photo aspect-[4/5]">
@@ -85,9 +70,6 @@ export default function ProjectsEnPage() {
                   <span>Custom steel gate</span>
                   <span className="mute">Fabrication</span>
                 </figcaption>
-                <p className="text-xs mt-1">
-                  <span className="ph" data-nosnippet="">Location · year</span>
-                </p>
               </figure>
               <figure className="reveal">
                 <div className="photo aspect-[4/5]">
@@ -97,9 +79,6 @@ export default function ProjectsEnPage() {
                   <span>Residential gate</span>
                   <span className="mute">Fabrication</span>
                 </figcaption>
-                <p className="text-xs mt-1">
-                  <span className="ph" data-nosnippet="">Location · year</span>
-                </p>
               </figure>
               <figure className="reveal">
                 <div className="photo aspect-[4/5]">
@@ -109,9 +88,6 @@ export default function ProjectsEnPage() {
                   <span>Rental equipment fleet</span>
                   <span className="mute">Rental</span>
                 </figcaption>
-                <p className="text-xs mt-1">
-                  <span className="ph" data-nosnippet="">Location · year</span>
-                </p>
               </figure>
               <figure className="reveal">
                 <div className="photo aspect-[4/5]">
@@ -121,9 +97,6 @@ export default function ProjectsEnPage() {
                   <span>Production workshop</span>
                   <span className="mute">Workshop</span>
                 </figcaption>
-                <p className="text-xs mt-1">
-                  <span className="ph" data-nosnippet="">Location · year</span>
-                </p>
               </figure>
             </div>
           </div>

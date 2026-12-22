@@ -10,26 +10,24 @@ const COPY = {
     title: ["Tumbuh bersama kami sebagai ", "member atau afiliator."],
     lead: "Daftarkan diri Anda, lalu tim kami akan menjelaskan cara bergabung dan bekerja bersama.",
     alt: "Rangka dan besi hollow di workshop fabrikasi CV. Karya Putra Ragil",
-    stepsKicker: "Cara bergabung", stepsTitle: "Tiga langkah sederhana.",
-    steps: [["Daftar", "Isi formulir pendaftaran di halaman ini."], ["Dihubungi tim kami", "Tim kami menghubungi Anda untuk menjelaskan detailnya."], ["Mulai bergabung", "Setelah sepakat, Anda mulai bergabung bersama kami."]],
-    perksKicker: "Manfaat", perksTitle: "Yang Anda dapatkan.",
-    perks: [["Member: potongan harga", "Harga khusus member, berbeda dengan konsumen umum."], ["Member: kesempatan hadiah", "Berkesempatan mendapat hadiah dari total pembelian Anda."], ["Afiliator: memasarkan", "Bergabung memasarkan produk dan layanan yang kami jual."], ["Afiliator: penghasilan", "Mendapat penghasilan dari barang yang Anda jual, seperti program afiliasi pada umumnya."]],
-    note: "Skema dan manfaat lengkap dijelaskan tim kami setelah pendaftaran.",
+    stepsKicker: "Cara bergabung", stepsTitle: "Empat langkah sederhana.",
+    steps: [["Daftar", "Isi formulir pendaftaran di halaman ini."], ["Dihubungi tim kami", "Tim kami menghubungi Anda untuk menjelaskan detailnya."], ["Mulai bergabung", "Setelah sepakat, Anda mulai bergabung bersama kami."], ["Selamat bergabung", "Selamat bergabung di keluarga besar CV. Karya Putra Ragil. Rasakan manfaat dan keuntungan bergabung bersama kami."]],
+    perksTitle: "Manfaat bergabung.",
+    note: "Manfaat dan keuntungan untuk member maupun afiliator bisa Anda tanyakan saat mendaftar.",
   },
   en: {
     kicker: "Member & Affiliate",
     title: ["Grow with us as a ", "member or affiliate."],
     lead: "Register, and our team will explain how to join and work with us.",
     alt: "Steel frames and hollow sections in CV. Karya Putra Ragil's fabrication workshop",
-    stepsKicker: "How to join", stepsTitle: "Three simple steps.",
-    steps: [["Register", "Fill in the registration form on this page."], ["Our team contacts you", "We get in touch to explain the details."], ["Start joining", "Once agreed, you start working with us."]],
-    perksKicker: "Benefits", perksTitle: "What you get.",
-    perks: [["Member: discounts", "Member pricing that differs from the public price."], ["Member: rewards", "A chance to win rewards based on your total purchases."], ["Affiliate: promote", "Join in marketing the products and services we sell."], ["Affiliate: earn", "Earn from the items you sell, as in a typical affiliate programme."]],
-    note: "Full scheme and benefits are explained by our team after registration.",
+    stepsKicker: "How to join", stepsTitle: "Four simple steps.",
+    steps: [["Register", "Fill in the registration form on this page."], ["Our team contacts you", "We get in touch to explain the details."], ["Start joining", "Once agreed, you start working with us."], ["Welcome aboard", "Welcome to the CV. Karya Putra Ragil family. Enjoy the benefits and advantages of joining us."]],
+    perksTitle: "Member benefits.",
+    note: "Ask us about member and affiliate benefits when you register.",
   },
 };
 
-function Cards({ kicker, title, items, grid = "", children }) {
+function Cards({ kicker, title, items, grid = "" }) {
   return (
     <section className="sec">
       <div className="wrap">
@@ -48,7 +46,6 @@ function Cards({ kicker, title, items, grid = "", children }) {
             </div>
           ))}
         </div>
-        {children}
       </div>
     </section>
   );
@@ -74,10 +71,13 @@ export default function MemberPage({ lang }) {
             <p className="mute mt-6 max-w-2xl text-lg reveal">{c.lead}</p>
           </div>
         </section>
-        <Cards kicker={c.stepsKicker} title={c.stepsTitle} items={c.steps} />
-        <Cards kicker={c.perksKicker} title={c.perksTitle} items={c.perks} grid="perks2">
-          <p className="mt-8 reveal">{c.note}</p>
-        </Cards>
+        <Cards kicker={c.stepsKicker} title={c.stepsTitle} items={c.steps} grid="perks2" />
+        <section className="sec">
+          <div className="wrap reveal">
+            <h2>{c.perksTitle}</h2>
+            <p className="mt-5 max-w-2xl text-lg">{c.note}</p>
+          </div>
+        </section>
         <FormSection kind="member" lang={lang} />
         <CtaSection lang={lang} />
       </main>

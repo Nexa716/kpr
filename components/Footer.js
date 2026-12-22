@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import LangSwitch from "@/components/LangSwitch";
+import Hours from "@/components/Hours";
 import Pin from "@/components/Pin";
 import { BUSINESS } from "@/lib/business";
 import { COPY, ROUTES, WHATSAPP_URL } from "@/lib/site";
@@ -21,9 +22,6 @@ export default function Footer({ lang }) {
             </span>
           </Link>
           <p>{copy.footerAbout}</p>
-          <a className="ft-pin" href={BUSINESS.mapsUrl} {...external}>
-            <Pin /> {BUSINESS.shortLocation[lang]}
-          </a>
         </div>
 
         <nav aria-label={copy.footerNav}>
@@ -46,24 +44,35 @@ export default function Footer({ lang }) {
               </svg>
               <span>
                 WhatsApp
-                <small>+62 851 5677 8896</small>
+                <small>{lang === "id" ? "Chat dengan admin" : "Chat with our admin"}</small>
+              </span>
+            </a>
+            <a className="ft-action" href={`https://www.instagram.com/${BUSINESS.instagram}/`} {...external}>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+                <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17" cy="7" r="0.6" />
+              </svg>
+              <span>
+                Instagram
+                <small>@{BUSINESS.instagram}</small>
               </span>
             </a>
             <a className="ft-action" href={BUSINESS.mapsUrl} {...external}>
               <Pin />
               <span>
                 {lang === "id" ? "Lihat lokasi" : "View location"}
-                <small>{BUSINESS.region[lang]}</small>
+                <small>{BUSINESS.streetAddress || BUSINESS.region[lang]}</small>
               </span>
             </a>
           </div>
-          {BUSINESS.streetAddress && <p className="ft-note">{BUSINESS.streetAddress}</p>}
-          {BUSINESS.openingHours[lang] && <p className="ft-note">{BUSINESS.openingHours[lang]}</p>}
+          <p className="ft-title ft-hours-title">{lang === "id" ? "Jam operasional" : "Opening hours"}</p>
+          <Hours lang={lang} className="ft-hours" />
         </div>
       </div>
 
       <div className="wrap ft-bottom">
-        <p>© {new Date().getFullYear()} CV. Karya Putra Ragil · NIB 1239000211793</p>
+        <p>© {new Date().getFullYear()} CV. Karya Putra Ragil</p>
         <LangSwitch lang={lang} />
       </div>
     </footer>

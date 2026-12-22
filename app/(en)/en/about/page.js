@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Image from "next/image";
 import AboutStory from "@/components/AboutStory";
 import CtaSection from "@/components/CtaSection";
@@ -84,30 +85,12 @@ export default function AboutEnPage() {
                 <dd>Contracting, trading, construction equipment rental, services and supply</dd>
               </div>
               <div>
-                <dt>Notary</dt>
-                <dd>Dian Nuryanti, S.E., S.H., M.Kn</dd>
-              </div>
-              <div>
-                <dt>Deed number</dt>
-                <dd>AHU-00483.AH.02.01 TH 2018, dated 19 November 2018</dd>
-              </div>
-              <div>
-                <dt>Ministry of Law and Human Rights decree</dt>
-                <dd>AHU-0011956-AH.01.14 of 2021</dd>
-              </div>
-              <div>
-                <dt>Business ID (NIB)</dt>
-                <dd>1239000211793</dd>
+                <dt>Legal documents</dt>
+                <dd><Link href="/en/investors#legalitas" className="link">Deed, ministry decree & NIB →</Link></dd>
               </div>
               <div>
                 <dt>Registered address</dt>
                 <dd>Tileng Village RT 001/RW 001, Dagangan, Madiun, East Java 63172, Indonesia</dd>
-              </div>
-              <div>
-                <dt>Sector certification</dt>
-                <dd>
-                  <span className="ph" data-nosnippet="">SBU / construction certificate number</span>
-                </dd>
               </div>
             </dl>
           </div>

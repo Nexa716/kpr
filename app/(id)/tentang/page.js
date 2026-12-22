@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Image from "next/image";
 import AboutStory from "@/components/AboutStory";
 import CtaSection from "@/components/CtaSection";
@@ -84,30 +85,12 @@ export default function AboutPage() {
                 <dd>Kontraktor, perdagangan, persewaan alat bangunan, jasa, dan supplier</dd>
               </div>
               <div>
-                <dt>Akta notaris</dt>
-                <dd>Dian Nuryanti, S.E., S.H., M.Kn</dd>
-              </div>
-              <div>
-                <dt>Nomor akta</dt>
-                <dd>AHU-00483.AH.02.01 TH 2018, tanggal 19 November 2018</dd>
-              </div>
-              <div>
-                <dt>SK Kemenkumham RI</dt>
-                <dd>AHU-0011956-AH.01.14 Tahun 2021</dd>
-              </div>
-              <div>
-                <dt>NIB</dt>
-                <dd>1239000211793</dd>
+                <dt>Dokumen legalitas</dt>
+                <dd><Link href="/investor#legalitas" className="link">Akta, SK Kemenkumham & NIB →</Link></dd>
               </div>
               <div>
                 <dt>Alamat</dt>
                 <dd>Desa Tileng RT 001/RW 001, Kec. Dagangan, Kab. Madiun, Jawa Timur 63172</dd>
-              </div>
-              <div>
-                <dt>Sertifikasi bidang</dt>
-                <dd>
-                  <span className="ph" data-nosnippet="">Nomor SBU / sertifikat konstruksi</span>
-                </dd>
               </div>
             </dl>
           </div>

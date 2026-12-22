@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import LangSwitch from "@/components/LangSwitch";
 import NavIcon from "@/components/NavIcons";
+import Hours from "@/components/Hours";
 import { BUSINESS } from "@/lib/business";
 import { COPY, ROUTES, WHATSAPP_URL } from "@/lib/site";
 
@@ -50,7 +51,7 @@ export default function MobileMenu({ lang, pathname, open, onClose, closeRef }) 
         <div className="drawer-foot">
           <LangSwitch lang={lang} />
           <a href={WHATSAPP_URL} className="btn btn-cu drawer-chat">{text.chat}</a>
-          {BUSINESS.openingHours[lang] && <p>{BUSINESS.openingHours[lang]}</p>}
+          <Hours lang={lang} className="ft-hours" />
         </div>
       </div>
     </div>

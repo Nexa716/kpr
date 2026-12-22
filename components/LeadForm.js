@@ -106,9 +106,9 @@ export default function LeadForm({ kind, lang }) {
     {status === "handoff" && (
       <div className="lead-card lead-done" role="status">
         <p>{t.handoff}</p>
-        {BUSINESS.registrationAdmins.map(([number, shown], i) => (
+        {BUSINESS.registrationAdmins.map(([number], i) => (
           <a key={number} className={i ? "btn lead-wa" : "btn btn-cu"} href={`https://wa.me/${number}?text=${encodeURIComponent(message)}`} target="_blank" rel="noopener noreferrer">
-            {t.sendTo} {shown}
+            {t.sendTo} Admin KPR {i + 1}
           </a>
         ))}
         <button type="button" className="lead-back" onClick={() => setStatus("idle")}>{t.back}</button>

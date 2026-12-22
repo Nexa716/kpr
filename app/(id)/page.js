@@ -80,7 +80,7 @@ export default function HomePage() {
             <div className="lg:col-span-6 lg:col-start-7 reveal">
               <p className="text-lg">CV. Karya Putra Ragil, perusahaan yang didirikan pada 19 September 2015 dan berkantor pusat di Madiun, Jawa Timur.</p>
               <p className="mute mt-5">Kami bekerja untuk klien pemerintah, swasta, dan perorangan. Fondasi kami sederhana: manajemen operasional yang tertib, pengelolaan risiko yang hati-hati, dan kemitraan yang dijaga dengan baik.</p>
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-10">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-10">
                 <div className="border-t hair pt-5">
                   <p className="disp text-2xl" style={{ color: "var(--cu-hi)" }}>19.09.2015</p>
                   <p className="mute text-sm mt-1">Tanggal berdiri</p>
@@ -88,10 +88,6 @@ export default function HomePage() {
                 <div className="border-t hair pt-5">
                   <p className="disp text-2xl" style={{ color: "var(--cu-hi)" }}>Madiun</p>
                   <p className="mute text-sm mt-1">Kantor pusat, Jawa Timur</p>
-                </div>
-                <div className="border-t hair pt-5">
-                  <p className="disp text-2xl" style={{ color: "var(--cu-hi)" }}>NIB</p>
-                  <p className="mute text-sm mt-1">1239000211793</p>
                 </div>
               </div>
               <Link href="/tentang" className="link inline-block mt-10">Profil perusahaan →</Link>

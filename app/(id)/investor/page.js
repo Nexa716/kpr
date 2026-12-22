@@ -134,7 +134,7 @@ export default function InvestorsPage() {
                 <p className="kicker ukick">Peta Pertumbuhan</p>
                 <h2 className="mt-5">
                   {"Dari bengkel las menuju "}
-                  <em>grup usaha</em>
+                  <em>perusahaan multi-sektor</em>
                   .
                 </h2>
               </div>
@@ -176,7 +176,7 @@ export default function InvestorsPage() {
             </ol>
           </div>
         </section>
-        <section className="sec">
+        <section className="sec" id="legalitas">
           <div className="wrap">
             <div className="uhead reveal">
               <div>

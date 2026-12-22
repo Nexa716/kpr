@@ -134,7 +134,7 @@ export default function InvestorsEnPage() {
                 <p className="kicker ukick">Growth Map</p>
                 <h2 className="mt-5">
                   {"From a welding shop to a "}
-                  <em>business group</em>
+                  <em>multi-sector company</em>
                   .
                 </h2>
               </div>
@@ -176,7 +176,7 @@ export default function InvestorsEnPage() {
             </ol>
           </div>
         </section>
-        <section className="sec">
+        <section className="sec" id="legalitas">
           <div className="wrap">
             <div className="uhead reveal">
               <div>
