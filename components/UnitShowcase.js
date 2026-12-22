@@ -10,8 +10,8 @@ const UNITS = {
     ["mekanikal-elektrikal", "Mekanikal & Elektrikal", "Instalasi, perawatan, dan perbaikan sistem mekanikal-elektrikal untuk gedung dan industri, supaya operasional tetap berjalan.", "f029f0c7-9a69-4392-bcbe-ce5308011fa2.png"],
     ["toko-bangunan", "Perdagangan, Supplier & Sewa Alat", "Material bangunan untuk proyek besar maupun kebutuhan sehari-hari, serta persewaan alat bangunan.", "2197bb8c-56d0-44d7-98ce-32bf81c9e4bc.jpg"],
     ["fnb", "Food & Beverage", "Payung usaha untuk warung serta toko makanan dan minuman.", "7fc75f7a-3f4f-4490-82c0-fa9ca4c5f7f6.jpg"],
-    ["travel", "Tour & Travel", "Layanan perjalanan wisata.", "cf6563f7-cfe0-420e-aeac-15ae6b12132d.jpg"],
-    ["rental", "Rental & Carter", "Layanan rental dan carter.", "cf6563f7-cfe0-420e-aeac-15ae6b12132d.jpg"],
+    ["travel", "Tour & Travel", "Layanan perjalanan wisata.", "proyek/foto-33.jpg"],
+    ["rental", "Rental & Carter", "Layanan rental dan carter.", "proyek/foto-31.jpg"],
   ],
   en: [
     ["construction", "Construction & Civil", "From planning to handover: buildings, homes, and civil works for government, private, and individual clients.", "235b06ad-8fec-4c43-be0d-e81a56ed5c21.jpg"],
@@ -19,15 +19,15 @@ const UNITS = {
     ["mechanical-electrical", "Mechanical & Electrical", "Installation, maintenance, and repair of mechanical and electrical systems for buildings and industry, keeping operations running.", "f029f0c7-9a69-4392-bcbe-ce5308011fa2.png"],
     ["supply", "Trading, Supplier & Equipment Rental", "Building materials for large projects and everyday needs, plus construction equipment rental.", "2197bb8c-56d0-44d7-98ce-32bf81c9e4bc.jpg"],
     ["food-beverage", "Food & Beverage", "The umbrella for our food and beverage stalls and shops.", "7fc75f7a-3f4f-4490-82c0-fa9ca4c5f7f6.jpg"],
-    ["travel", "Tour & Travel", "Tour and travel services.", "cf6563f7-cfe0-420e-aeac-15ae6b12132d.jpg"],
-    ["rental", "Rental & Charter", "Rental and charter services.", "cf6563f7-cfe0-420e-aeac-15ae6b12132d.jpg"],
+    ["travel", "Tour & Travel", "Tour and travel services.", "proyek/foto-33.jpg"],
+    ["rental", "Rental & Charter", "Rental and charter services.", "proyek/foto-31.jpg"],
   ],
 };
 
 // Same order as UNITS.
 const ALT = {
-  id: ["Kanopi dan pagar putih terpasang di rumah tinggal", "Pagar besi custom dengan ornamen gunungan wayang", "Pekerja mengelas struktur baja di proyek konstruksi saat senja", "Mesin molen dan perancah oranye untuk persewaan alat bangunan", "Interior ruang usaha kuliner dengan meja kayu dan lampu gantung", "Rangka pagar besi tinggi dengan latar langit dan pohon kelapa", "Rangka pagar besi tinggi dengan latar langit dan pohon kelapa"],
-  en: ["Canopy and white gate installed on a house", "Custom steel gate with wayang gunungan ornaments", "Workers welding a steel structure on a construction site at dusk", "Orange concrete mixer and scaffolding frames for equipment rental", "Dining space with wooden tables and pendant lamps", "Tall steel gate frame against the sky and a palm tree", "Tall steel gate frame against the sky and a palm tree"],
+  id: ["Kanopi dan pagar putih terpasang di rumah tinggal", "Pagar besi custom dengan ornamen gunungan wayang", "Pekerja mengelas struktur baja di proyek konstruksi saat senja", "Mesin molen dan perancah oranye untuk persewaan alat bangunan", "Interior ruang usaha kuliner dengan meja kayu dan lampu gantung", "Ilustrasi armada tour dan travel", "Ilustrasi kendaraan rental dan carter"],
+  en: ["Canopy and white gate installed on a house", "Custom steel gate with wayang gunungan ornaments", "Workers welding a steel structure on a construction site at dusk", "Orange concrete mixer and scaffolding frames for equipment rental", "Dining space with wooden tables and pendant lamps", "Illustration of a tour and travel fleet", "Illustration of a rental and charter vehicle"],
 };
 
 export default function UnitShowcase({ lang }) {

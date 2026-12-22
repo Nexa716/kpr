@@ -219,7 +219,7 @@ export default function BusinessUnitsPage() {
                   <span className="uarrow">→</span>
                 </div>
                 <div className="uphoto">
-                  <Image src="/images/cf6563f7-cfe0-420e-aeac-15ae6b12132d.jpg" alt="Rangka pagar besi tinggi dengan latar langit dan pohon kelapa" loading="lazy" width={819} height={1024} sizes="(max-width: 767px) 100vw, 50vw" />
+                  <Image src="/images/proyek/foto-33.jpg" alt="Ilustrasi armada tour dan travel" loading="lazy" width={1200} height={675} sizes="(max-width: 767px) 100vw, 50vw" />
                 </div>
                 <span className="ubar" aria-hidden="true" />
               </Link>
@@ -247,7 +247,7 @@ export default function BusinessUnitsPage() {
                   <span className="uarrow">→</span>
                 </div>
                 <div className="uphoto">
-                  <Image src="/images/cf6563f7-cfe0-420e-aeac-15ae6b12132d.jpg" alt="Rangka pagar besi tinggi dengan latar langit dan pohon kelapa" loading="lazy" width={819} height={1024} sizes="(max-width: 767px) 100vw, 50vw" />
+                  <Image src="/images/proyek/foto-31.jpg" alt="Ilustrasi kendaraan rental dan carter" loading="lazy" width={1200} height={800} sizes="(max-width: 767px) 100vw, 50vw" />
                 </div>
                 <span className="ubar" aria-hidden="true" />
               </Link>
