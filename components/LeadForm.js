@@ -1,8 +1,9 @@
 "use client";
 
+import { textFor } from "@/lib/i18n";
 import { useState } from "react";
 import { BUSINESS } from "@/lib/business";
-import { FORM_CONFIG, submitLead, validate, waMessage } from "@/lib/form";
+import { submitLead, validate, waMessage } from "@/lib/form";
 import { WHATSAPP_URL } from "@/lib/site";
 
 // [value sent to the backend (always Indonesian, so stored data is consistent), English label]
@@ -23,10 +24,10 @@ const TEXT = {
     submit: { investor: "Kirim Data", member: "Daftar Sekarang" }, sending: "Mengirim…", whatsapp: "Atau hubungi via WhatsApp",
     privacy: { investor: "Data Anda dijamin kerahasiaannya dan hanya digunakan untuk keperluan komunikasi investasi.", member: "Data Anda dijamin kerahasiaannya dan hanya digunakan untuk keperluan komunikasi pendaftaran." },
     success: "Terima kasih, data Anda sudah kami terima. Tim kami akan menghubungi Anda.",
-    handoff: "Satu langkah lagi: kirim data Anda lewat WhatsApp. Data baru kami terima setelah Anda menekan Kirim di WhatsApp.",
+    handoff: "Satu langkah lagi: kirim data Anda ke admin lewat WhatsApp.",
+    saved: "Data Anda sudah kami terima. Tim kami akan menghubungi Anda. Mau diproses lebih cepat? Chat admin lewat WhatsApp.",
     sendTo: "Kirim ke admin", back: "Ubah data",
-    failed: "Maaf, data belum terkirim. Coba lagi sebentar, atau hubungi kami lewat WhatsApp.",
-    errors: { required: "Bagian ini belum diisi.", whatsapp: "Gunakan nomor Indonesia, contoh 0812 3456 7890.", email: "Format email belum tepat, contoh nama@domain.com.", consent: "Centang persetujuan ini dulu, ya." },
+    errors: { required: "Bagian ini belum diisi.", whatsapp: "Nomor belum tepat. Contoh 0812 3456 7890, atau pakai +kode negara untuk nomor luar negeri.", email: "Format email belum tepat, contoh nama@domain.com.", consent: "Centang persetujuan ini dulu, ya." },
   },
   en: {
     name: "Full name", city: { investor: "City / Address", member: "City" }, wa: "Active WhatsApp number", email: "Email address",
@@ -37,21 +38,22 @@ const TEXT = {
     submit: { investor: "Send details", member: "Register now" }, sending: "Sending…", whatsapp: "Or reach us on WhatsApp",
     privacy: { investor: "Your data is kept confidential and only used for investment communication.", member: "Your data is kept confidential and only used for registration communication." },
     success: "Thank you, we have received your details. Our team will contact you.",
-    handoff: "One more step: send your details on WhatsApp. We only receive them once you press Send in WhatsApp.",
+    handoff: "One more step: send your details to our admin on WhatsApp.",
+    saved: "We have received your details and our team will contact you. Want it processed faster? Chat with our admin on WhatsApp.",
     sendTo: "Send to admin", back: "Edit details",
-    failed: "Sorry, your details were not sent. Please try again, or reach us on WhatsApp.",
-    errors: { required: "Please fill this in.", whatsapp: "Use an Indonesian number, e.g. 0812 3456 7890.", email: "That email looks off, e.g. name@domain.com.", consent: "Please tick this box first." },
+    errors: { required: "Please fill this in.", whatsapp: "Check the number, e.g. 0812 3456 7890, or +country code for numbers abroad.", email: "That email looks off, e.g. name@domain.com.", consent: "Please tick this box first." },
   },
 };
 
 export default function LeadForm({ kind, lang }) {
-  const t = TEXT[lang];
+  const t = TEXT[lang] ?? textFor(lang).leadForm;
   const choice = CHOICES[kind];
   const [errors, setErrors] = useState({});
-  const [status, setStatus] = useState("idle"); // idle | sending | done | failed
+  const [status, setStatus] = useState("idle"); // idle | sending | handoff | done (bots only)
   const [source, setSource] = useState("");
   const [message, setMessage] = useState("");
-  const label = ([value, en]) => (lang === "en" && en ? en : value);
+  const [saved, setSaved] = useState(false);
+  const label = ([value, en]) => (lang === "id" ? value : (textFor(lang).options?.[value] ?? en ?? value));
 
   async function onSubmit(event) {
     event.preventDefault();
@@ -66,17 +68,12 @@ export default function LeadForm({ kind, lang }) {
     setErrors(found);
     const first = Object.keys(found)[0];
     if (first) return form.elements[first]?.[0]?.focus?.() ?? form.elements[first]?.focus?.();
-    if (!FORM_CONFIG.endpoint) {
-      setMessage(waMessage(kind, data));
-      return setStatus("handoff");
-    }
     setStatus("sending");
-    try {
-      await submitLead(kind, data);
-      setStatus("done");
-    } catch {
-      setStatus("failed");
-    }
+    // a failed save must not block the lead: WhatsApp still carries the same details
+    // only claim "received" when the save really worked
+    setSaved(await submitLead(kind, data).then(() => true, (error) => (console.error(error), false)));
+    setMessage(waMessage(kind, data));
+    setStatus("handoff");
   }
 
   if (status === "done") {
@@ -105,7 +102,7 @@ export default function LeadForm({ kind, lang }) {
     <>
     {status === "handoff" && (
       <div className="lead-card lead-done" role="status">
-        <p>{t.handoff}</p>
+        <p>{saved ? t.saved : t.handoff}</p>
         {BUSINESS.registrationAdmins.map(([number], i) => (
           <a key={number} className={i ? "btn lead-wa" : "btn btn-cu"} href={`https://wa.me/${number}?text=${encodeURIComponent(message)}`} target="_blank" rel="noopener noreferrer">
             {t.sendTo} Admin KPR {i + 1}
@@ -117,7 +114,7 @@ export default function LeadForm({ kind, lang }) {
     <form className="lead-card" onSubmit={onSubmit} noValidate hidden={status === "handoff"}>
       {input("nama_lengkap", t.name, { autoComplete: "name" })}
       {input("kota", t.city[kind], { autoComplete: "address-level2" })}
-      {input("whatsapp", t.wa, { type: "tel", inputMode: "tel", autoComplete: "tel", placeholder: "0812 3456 7890" })}
+      {input("whatsapp", t.wa, { type: "tel", inputMode: "tel", autoComplete: "tel", placeholder: t.placeholder ?? "0812 3456 7890" })}
       {input("email", t.email, { type: "email", autoComplete: "email" })}
 
       <fieldset className="lead-field" {...aria(choice.name)}>
@@ -175,7 +172,6 @@ export default function LeadForm({ kind, lang }) {
         {error("persetujuan")}
       </div>
 
-      {status === "failed" && <p className="lead-error" role="alert">{t.failed}</p>}
       <button type="submit" className="btn btn-cu" disabled={status === "sending"}>
         {status === "sending" && <span className="lead-spin" aria-hidden="true" />}
         {status === "sending" ? t.sending : t.submit[kind]}

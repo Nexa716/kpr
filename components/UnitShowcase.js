@@ -1,3 +1,4 @@
+import { textFor } from "@/lib/i18n";
 import Image from "next/image";
 import Link from "next/link";
 import { ROUTES } from "@/lib/site";
@@ -31,19 +32,23 @@ const ALT = {
 };
 
 export default function UnitShowcase({ lang }) {
+  // other languages reuse the English anchors and photos with their own wording
+  const extra = textFor(lang).showcase;
+  const units = UNITS[lang] ?? UNITS.en.map(([anchor, , , photo], i) => [anchor, extra[i][0], extra[i][1], photo]);
+  const alts = ALT[lang] ?? extra.map((row) => row[2]);
   return (
     <div className="ushow">
-      {UNITS[lang].map(([anchor, name, text, photo], i) => (
+      {units.map(([anchor, name, text, photo], i) => (
         <Link key={anchor} href={`${ROUTES[lang][2]}#${anchor}`} className="utile">
-          <Image src={`/images/${photo}`} alt={ALT[lang][i]} fill sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 66vw" />
+          <Image src={`/images/${photo}`} alt={alts[i]} fill sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 66vw" />
           <span className="utile-top">
             <span>{`0${i + 1}`}</span>
-            <span className="utile-badge">{lang === "id" ? "Beroperasi" : "Operating"}</span>
+            <span className="utile-badge">{textFor(lang).ui.operating}</span>
           </span>
           <span className="utile-body">
             <h3>{name}</h3>
             <p>{text}</p>
-            <span className="utile-more">{lang === "id" ? "Lihat detail" : "View details"} →</span>
+            <span className="utile-more">{textFor(lang).ui.details} →</span>
           </span>
         </Link>
       ))}

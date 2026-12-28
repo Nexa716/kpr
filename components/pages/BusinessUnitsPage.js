@@ -3,40 +3,33 @@ import Link from "next/link";
 import CtaSection from "@/components/CtaSection";
 import JsonLd from "@/components/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
-import { pageMetadata } from "@/lib/metadata";
+import { textFor } from "@/lib/i18n";
+import { ROUTES } from "@/lib/site";
 
-export const metadata = pageMetadata({
-  title: "Construction, Welding & M&E Services in Madiun | KPR",
-  description: "KPR business units in Madiun: construction and civil works, welding and metal fabrication, mechanical and electrical, material supply, equipment rental.",
-  ogTitle: "Construction, Welding & M&E Services in Madiun | KPR",
-  ogDescription: "KPR business units in Madiun: construction and civil works, welding and metal fabrication, mechanical and electrical, material supply, equipment rental.",
-  locale: "en_US",
-  path: "/en/business-units",
-  alternates: { id: "/unit-usaha", en: "/en/business-units", "x-default": "/unit-usaha" },
-});
+export default function BusinessUnitsPage({ lang }) {
+  const t = textFor(lang).units;
 
-export default function BusinessUnitsEnPage() {
   return (
     <>
-      <JsonLd data={breadcrumbSchema("en", 2)} />
+      <JsonLd data={breadcrumbSchema(lang, 2)} />
       <main>
         <section className="hero-sub">
           <div className="bg">
-            <Image src="/images/235b06ad-8fec-4c43-be0d-e81a56ed5c21.jpg" alt="Canopy and white gate installed on a house" loading="eager" width={1024} height={1024} sizes="(max-width: 767px) 100vw, 50vw" />
+            <Image src="/images/235b06ad-8fec-4c43-be0d-e81a56ed5c21.jpg" alt={t.k1} loading="eager" width={1024} height={1024} sizes="(max-width: 767px) 100vw, 50vw" />
           </div>
           <div className="wrap relative">
-            <p className="kicker reveal">Business Units</p>
+            <p className="kicker reveal">{t.k2}</p>
             <h1 className="mt-6 max-w-4xl reveal">
-              {"A multi-sector company with "}
-              <em>integrated business pillars.</em>
+              {t.k3}
+              <em>{t.k4}</em>
             </h1>
-            <p className="mute mt-6 max-w-2xl text-lg reveal">From construction and fabrication to materials trading, every KPR unit complements the others within one business ecosystem.</p>
+            <p className="mute mt-6 max-w-2xl text-lg reveal">{t.k5}</p>
           </div>
         </section>
         <section className="sec">
           <div className="wrap">
             <div className="ugrid ugrid-lg">
-              <Link id="construction" style={{ scrollMarginTop: "6rem" }} href="/en/contact" className="ucard ucard-lg reveal">
+              <Link id={t.k6} style={{ scrollMarginTop: "6rem" }} href={ROUTES[lang][6]} className="ucard ucard-lg reveal">
                 <div className="ucard-ico">
                   <svg className="uico" viewBox="0 0 48 48" fill="none" stroke="#1A1A1A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <path d="M6 42h36" />
@@ -51,27 +44,27 @@ export default function BusinessUnitsEnPage() {
                 <div className="ucard-body">
                   <div className="ucard-top">
                     <span className="unum">01</span>
-                    <span className="ubadge ubadge-ok">Operating</span>
+                    <span className="ubadge ubadge-ok">{t.k7}</span>
                   </div>
-                  <h3 className="uname">{"Construction & Civil"}</h3>
-                  <p className="udesc">From planning to handover: buildings, homes, and civil works for government, private, and individual clients.</p>
+                  <h3 className="uname">{t.k8}</h3>
+                  <p className="udesc">{t.k9}</p>
                   <ul className="ulist">
-                    <li>Building construction and renovation</li>
-                    <li>Civil works</li>
-                    <li>Rooftop and covering systems</li>
+                    <li>{t.k10}</li>
+                    <li>{t.k11}</li>
+                    <li>{t.k12}</li>
                   </ul>
                   <span className="umore">
-                    {"View details "}
+                    {t.k13}
                     <i>→</i>
                   </span>
                   <span className="uarrow">→</span>
                 </div>
                 <div className="uphoto">
-                  <Image src="/images/235b06ad-8fec-4c43-be0d-e81a56ed5c21.jpg" alt="Canopy and white gate installed on a house" loading="lazy" width={1024} height={1024} sizes="(max-width: 767px) 100vw, 50vw" />
+                  <Image src="/images/235b06ad-8fec-4c43-be0d-e81a56ed5c21.jpg" alt={t.k1} loading="lazy" width={1024} height={1024} sizes="(max-width: 767px) 100vw, 50vw" />
                 </div>
                 <span className="ubar" aria-hidden="true" />
               </Link>
-              <Link id="fabrication" style={{ scrollMarginTop: "6rem" }} href="/en/contact" className="ucard ucard-lg reveal">
+              <Link id={t.k14} style={{ scrollMarginTop: "6rem" }} href={ROUTES[lang][6]} className="ucard ucard-lg reveal">
                 <div className="ucard-ico">
                   <svg className="uico" viewBox="0 0 48 48" fill="none" stroke="#1A1A1A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <path d="M10 30c0-9 6-16 14-16s14 7 14 16" />
@@ -83,27 +76,27 @@ export default function BusinessUnitsEnPage() {
                 <div className="ucard-body">
                   <div className="ucard-top">
                     <span className="unum">02</span>
-                    <span className="ubadge ubadge-ok">Operating</span>
+                    <span className="ubadge ubadge-ok">{t.k7}</span>
                   </div>
-                  <h3 className="uname">{"Welding & Metal Fabrication"}</h3>
-                  <p className="udesc">Steel frames, canopies, fences, and metal or aluminium products, built precisely to your drawings and needs.</p>
+                  <h3 className="uname">{t.k15}</h3>
+                  <p className="udesc">{t.k16}</p>
                   <ul className="ulist">
-                    <li>Custom canopies, gates and grilles</li>
-                    <li>Steel frameworks and structures</li>
-                    <li>Special-purpose machinery</li>
+                    <li>{t.k17}</li>
+                    <li>{t.k18}</li>
+                    <li>{t.k19}</li>
                   </ul>
                   <span className="umore">
-                    {"View details "}
+                    {t.k13}
                     <i>→</i>
                   </span>
                   <span className="uarrow">→</span>
                 </div>
                 <div className="uphoto">
-                  <Image src="/images/aa82cfa7-12a9-4bbf-9150-cda609366d8f.jpg" alt="Custom steel gate with wayang gunungan ornaments" loading="lazy" width={1024} height={768} sizes="(max-width: 767px) 100vw, 50vw" />
+                  <Image src="/images/aa82cfa7-12a9-4bbf-9150-cda609366d8f.jpg" alt={t.k20} loading="lazy" width={1024} height={768} sizes="(max-width: 767px) 100vw, 50vw" />
                 </div>
                 <span className="ubar" aria-hidden="true" />
               </Link>
-              <Link id="mechanical-electrical" style={{ scrollMarginTop: "6rem" }} href="/en/contact" className="ucard ucard-lg reveal">
+              <Link id={t.k21} style={{ scrollMarginTop: "6rem" }} href={ROUTES[lang][6]} className="ucard ucard-lg reveal">
                 <div className="ucard-ico">
                   <svg className="uico" viewBox="0 0 48 48" fill="none" stroke="#1A1A1A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <circle cx="24" cy="24" r="6" stroke="#DD611F" />
@@ -114,27 +107,27 @@ export default function BusinessUnitsEnPage() {
                 <div className="ucard-body">
                   <div className="ucard-top">
                     <span className="unum">03</span>
-                    <span className="ubadge ubadge-ok">Operating</span>
+                    <span className="ubadge ubadge-ok">{t.k7}</span>
                   </div>
-                  <h3 className="uname">{"Mechanical & Electrical"}</h3>
-                  <p className="udesc">Installation, maintenance, and repair of mechanical and electrical systems for buildings and industry, keeping operations running.</p>
+                  <h3 className="uname">{t.k22}</h3>
+                  <p className="udesc">{t.k23}</p>
                   <ul className="ulist">
-                    <li>{"Industrial M&E building maintenance"}</li>
-                    <li>Mechanical installation</li>
-                    <li>Electrical installation</li>
+                    <li>{t.k24}</li>
+                    <li>{t.k25}</li>
+                    <li>{t.k26}</li>
                   </ul>
                   <span className="umore">
-                    {"View details "}
+                    {t.k13}
                     <i>→</i>
                   </span>
                   <span className="uarrow">→</span>
                 </div>
                 <div className="uphoto">
-                  <Image src="/images/f029f0c7-9a69-4392-bcbe-ce5308011fa2.png" alt="Workers welding a steel structure on a construction site at dusk" loading="lazy" width={1376} height={768} sizes="(max-width: 767px) 100vw, 50vw" />
+                  <Image src="/images/f029f0c7-9a69-4392-bcbe-ce5308011fa2.png" alt={t.k27} loading="lazy" width={1376} height={768} sizes="(max-width: 767px) 100vw, 50vw" />
                 </div>
                 <span className="ubar" aria-hidden="true" />
               </Link>
-              <Link id="supply" style={{ scrollMarginTop: "6rem" }} href="/en/contact" className="ucard ucard-lg reveal">
+              <Link id={t.k28} style={{ scrollMarginTop: "6rem" }} href={ROUTES[lang][6]} className="ucard ucard-lg reveal">
                 <div className="ucard-ico">
                   <svg className="uico" viewBox="0 0 48 48" fill="none" stroke="#1A1A1A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <rect x="6" y="32" width="36" height="8" />
@@ -146,27 +139,27 @@ export default function BusinessUnitsEnPage() {
                 <div className="ucard-body">
                   <div className="ucard-top">
                     <span className="unum">04</span>
-                    <span className="ubadge ubadge-ok">Operating</span>
+                    <span className="ubadge ubadge-ok">{t.k7}</span>
                   </div>
-                  <h3 className="uname">{"Trading, Supplier & Equipment Rental"}</h3>
-                  <p className="udesc">Building materials for large projects and everyday needs, plus construction equipment rental.</p>
+                  <h3 className="uname">{t.k29}</h3>
+                  <p className="udesc">{t.k30}</p>
                   <ul className="ulist">
-                    <li>Building materials</li>
-                    <li>Project material supply</li>
-                    <li>Construction equipment rental</li>
+                    <li>{t.k31}</li>
+                    <li>{t.k32}</li>
+                    <li>{t.k33}</li>
                   </ul>
                   <span className="umore">
-                    {"View details "}
+                    {t.k13}
                     <i>→</i>
                   </span>
                   <span className="uarrow">→</span>
                 </div>
                 <div className="uphoto">
-                  <Image src="/images/2197bb8c-56d0-44d7-98ce-32bf81c9e4bc.jpg" alt="Orange concrete mixer and scaffolding frames for equipment rental" loading="lazy" width={1024} height={1024} sizes="(max-width: 767px) 100vw, 50vw" />
+                  <Image src="/images/2197bb8c-56d0-44d7-98ce-32bf81c9e4bc.jpg" alt={t.k34} loading="lazy" width={1024} height={1024} sizes="(max-width: 767px) 100vw, 50vw" />
                 </div>
                 <span className="ubar" aria-hidden="true" />
               </Link>
-              <Link id="food-beverage" style={{ scrollMarginTop: "6rem" }} href="/en/contact" className="ucard ucard-lg reveal">
+              <Link id={t.k35} style={{ scrollMarginTop: "6rem" }} href={ROUTES[lang][6]} className="ucard ucard-lg reveal">
                 <div className="ucard-ico">
                   <svg className="uico" viewBox="0 0 48 48" fill="none" stroke="#1A1A1A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <path d="M10 22h24v8a10 10 0 0 1-10 10h-4a10 10 0 0 1-10-10z" />
@@ -178,26 +171,26 @@ export default function BusinessUnitsEnPage() {
                 <div className="ucard-body">
                   <div className="ucard-top">
                     <span className="unum">05</span>
-                    <span className="ubadge ubadge-ok">Operating</span>
+                    <span className="ubadge ubadge-ok">{t.k7}</span>
                   </div>
                   <h3 className="uname">{"Food & Beverage"}</h3>
-                  <p className="udesc">The umbrella for our food and beverage stalls and shops.</p>
+                  <p className="udesc">{t.k36}</p>
                   <ul className="ulist">
-                    <li>Food ingredient trading</li>
-                    <li>Culinary ventures</li>
+                    <li>{t.k37}</li>
+                    <li>{t.k38}</li>
                   </ul>
                   <span className="umore">
-                    {"View details "}
+                    {t.k13}
                     <i>→</i>
                   </span>
                   <span className="uarrow">→</span>
                 </div>
                 <div className="uphoto">
-                  <Image src="/images/7fc75f7a-3f4f-4490-82c0-fa9ca4c5f7f6.jpg" alt="Dining space with wooden tables and pendant lamps" loading="lazy" width={1024} height={1024} sizes="(max-width: 767px) 100vw, 50vw" />
+                  <Image src="/images/7fc75f7a-3f4f-4490-82c0-fa9ca4c5f7f6.jpg" alt={t.k39} loading="lazy" width={1024} height={1024} sizes="(max-width: 767px) 100vw, 50vw" />
                 </div>
                 <span className="ubar" aria-hidden="true" />
               </Link>
-              <Link id="travel" style={{ scrollMarginTop: "6rem" }} href="/en/contact" className="ucard ucard-lg reveal">
+              <Link id="travel" style={{ scrollMarginTop: "6rem" }} href={ROUTES[lang][6]} className="ucard ucard-lg reveal">
                 <div className="ucard-ico">
                   <svg className="uico" viewBox="0 0 48 48" fill="none" stroke="#1A1A1A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <path d="M6 26l8 2 8-8-12-8 4-2 16 4 6-6c2-2 5-2 6 0 1 1 1 4-1 6l-6 6 4 16-2 4-8-12-8 8 2 8-2 2-5-7-7-5z" />
@@ -207,23 +200,23 @@ export default function BusinessUnitsEnPage() {
                 <div className="ucard-body">
                   <div className="ucard-top">
                     <span className="unum">06</span>
-                    <span className="ubadge ubadge-ok">Operating</span>
+                    <span className="ubadge ubadge-ok">{t.k7}</span>
                   </div>
                   <h3 className="uname">{"Tour & Travel"}</h3>
-                  <p className="udesc">Tour and travel services.</p>
+                  <p className="udesc">{t.k40}</p>
                   <ul className="ulist" />
                   <span className="umore">
-                    {"View details "}
+                    {t.k13}
                     <i>→</i>
                   </span>
                   <span className="uarrow">→</span>
                 </div>
                 <div className="uphoto">
-                  <Image src="/images/proyek/foto-33.jpg" alt="Illustration of a tour and travel fleet" loading="lazy" width={1200} height={675} sizes="(max-width: 767px) 100vw, 50vw" />
+                  <Image src="/images/proyek/foto-33.jpg" alt={t.k41} loading="lazy" width={1200} height={675} sizes="(max-width: 767px) 100vw, 50vw" />
                 </div>
                 <span className="ubar" aria-hidden="true" />
               </Link>
-              <Link id="rental" style={{ scrollMarginTop: "6rem" }} href="/en/contact" className="ucard ucard-lg reveal">
+              <Link id="rental" style={{ scrollMarginTop: "6rem" }} href={ROUTES[lang][6]} className="ucard ucard-lg reveal">
                 <div className="ucard-ico">
                   <svg className="uico" viewBox="0 0 48 48" fill="none" stroke="#1A1A1A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <path d="M6 34v-8l5-10h22l7 10h2v8H6z" />
@@ -235,26 +228,26 @@ export default function BusinessUnitsEnPage() {
                 <div className="ucard-body">
                   <div className="ucard-top">
                     <span className="unum">07</span>
-                    <span className="ubadge ubadge-ok">Operating</span>
+                    <span className="ubadge ubadge-ok">{t.k7}</span>
                   </div>
-                  <h3 className="uname">{"Rental & Charter"}</h3>
-                  <p className="udesc">Rental and charter services.</p>
+                  <h3 className="uname">{t.k42}</h3>
+                  <p className="udesc">{t.k43}</p>
                   <ul className="ulist" />
                   <span className="umore">
-                    {"View details "}
+                    {t.k13}
                     <i>→</i>
                   </span>
                   <span className="uarrow">→</span>
                 </div>
                 <div className="uphoto">
-                  <Image src="/images/proyek/foto-31.jpg" alt="Illustration of a rental and charter vehicle" loading="lazy" width={1200} height={800} sizes="(max-width: 767px) 100vw, 50vw" />
+                  <Image src="/images/proyek/foto-31.jpg" alt={t.k44} loading="lazy" width={1200} height={800} sizes="(max-width: 767px) 100vw, 50vw" />
                 </div>
                 <span className="ubar" aria-hidden="true" />
               </Link>
             </div>
           </div>
         </section>
-        <CtaSection lang="en" />
+        <CtaSection lang={lang} />
       </main>
     </>
   );

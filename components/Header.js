@@ -90,13 +90,13 @@ export default function Header({ lang }) {
           </Link>
           <nav className="nav dnav gap-8" aria-label="Main">{links}</nav>
           <div className="dnav items-center gap-6">
-            <LangSwitch lang={lang} />
+            <LangSwitch lang={lang} compact />
             <Link href={ROUTES[lang][CONTACT]} className="btn btn-line" style={{ padding: ".6rem 1.1rem" }}>
               {copy.contactButton}
             </Link>
           </div>
           <div className="mnav items-center">
-            <LangSwitch lang={lang} />
+            <LangSwitch lang={lang} compact />
             <Link href={ROUTES[lang][CONTACT]} className="btn btn-line mnav-cta">
               {copy.contactButton}
             </Link>

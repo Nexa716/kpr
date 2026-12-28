@@ -1,3 +1,4 @@
+import { textFor } from "@/lib/i18n";
 import Image from "next/image";
 
 // Company story, wording supplied by the client.
@@ -27,7 +28,7 @@ const COPY = {
 };
 
 export default function AboutStory({ lang }) {
-  const t = COPY[lang];
+  const t = COPY[lang] ?? textFor(lang).aboutStory;
 
   return (
     <section className="sec">

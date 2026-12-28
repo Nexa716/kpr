@@ -1,3 +1,4 @@
+import { textFor } from "@/lib/i18n";
 import Image from "next/image";
 import Link from "next/link";
 import LangSwitch from "@/components/LangSwitch";
@@ -14,7 +15,7 @@ const TEXT = {
 // Slide-in drawer for phones and tablets. Open state is owned by Header.
 export default function MobileMenu({ lang, pathname, open, onClose, closeRef }) {
   const copy = COPY[lang];
-  const text = TEXT[lang];
+  const text = TEXT[lang] ?? textFor(lang).drawer;
 
   return (
     <div className={open ? "drawer-root open" : "drawer-root"} inert={!open} data-nosnippet="">

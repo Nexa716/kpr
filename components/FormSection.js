@@ -1,3 +1,4 @@
+import { textFor } from "@/lib/i18n";
 import LeadForm from "@/components/LeadForm";
 
 const HEADINGS = {
@@ -12,7 +13,7 @@ const HEADINGS = {
 };
 
 export default function FormSection({ kind, lang }) {
-  const [kicker, title, subtitle] = HEADINGS[kind][lang];
+  const [kicker, title, subtitle] = HEADINGS[kind][lang] ?? textFor(lang).formSection[kind];
 
   return (
     <section className="sec formsec" id={lang === "id" ? "daftar" : "register"}>

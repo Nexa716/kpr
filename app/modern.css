@@ -137,7 +137,7 @@ iframe { border-radius: var(--r); }
 .drawer-nav a.on .drawer-arrow { color: #fff; }
 .drawer-foot { margin-top: auto; display: flex; flex-direction: column; gap: 0.8rem; }
 .drawer-foot p { margin: 0; text-align: center; font-size: 0.76rem; color: #a8a49e; }
-.drawer-foot .lang { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; border-radius: 999px; background: var(--g); }
+.drawer-foot .lang { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; padding: 4px; border-radius: 999px; background: var(--g); }
 .drawer-foot .lang > span { display: none; }
 .drawer-foot .lang a { display: grid; place-items: center; min-height: 40px; border-radius: 999px; color: var(--dw); font-weight: 700; }
 .drawer-foot .lang a.on { background: var(--dw); color: var(--k); }
@@ -493,7 +493,15 @@ footer > .wrap.ft-bottom { padding-top: 1.25rem !important; padding-bottom: 1.25
 
 .pgroup + .pgroup { margin-top: clamp(3rem, 7vw, 5rem); }
 .pgroup-title { margin-bottom: 1.25rem; font-size: clamp(1.35rem, 3vw, 2rem) !important; }
-@media (max-width: 639px) { .pgroup .photo { border-radius: 16px; } .pgroup figcaption { font-size: 0.8rem; line-height: 1.4; } }
+@media (max-width: 639px) { .pgroup .photo { border-radius: 16px; } }
 
 /* theme.css forces every grid to one column on phones; the gallery stays two-up */
 @media (max-width: 1023px) { .pgroup .pgrid.grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } }
+
+/* ---------- language menu ---------- */
+.lang-select { appearance: none; min-height: 44px; min-width: 52px; max-width: 62px; padding: 0 0.6rem; border-radius: 999px; border: 1px solid rgba(234, 231, 226, 0.3); background: transparent; color: #eae7e2; font: 700 0.75rem var(--f-body); cursor: pointer; }
+.lang-select option { color: #1a1a1a; }
+/* Chinese has no italics, and negative tracking crowds its characters. */
+:lang(zh-CN) em { font-style: normal !important; }
+:lang(zh-CN) h1, :lang(zh-CN) h2, :lang(zh-CN) h3 { letter-spacing: 0 !important; }
+:lang(zh-CN) .hero-title { word-spacing: -0.26em; }

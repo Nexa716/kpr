@@ -1,3 +1,4 @@
+import { textFor } from "@/lib/i18n";
 import Pin from "@/components/Pin";
 import { BUSINESS } from "@/lib/business";
 
@@ -7,7 +8,7 @@ const TEXT = {
 };
 
 export default function LocationSection({ lang }) {
-  const t = TEXT[lang];
+  const t = TEXT[lang] ?? textFor(lang).location;
 
   return (
     <section className="sec" id={lang === "id" ? "lokasi" : "location"}>

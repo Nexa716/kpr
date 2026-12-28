@@ -1,3 +1,4 @@
+import { textFor } from "@/lib/i18n";
 import Image from "next/image";
 import CtaSection from "@/components/CtaSection";
 import FormSection from "@/components/FormSection";
@@ -52,7 +53,7 @@ function Cards({ kicker, title, items, grid = "" }) {
 }
 
 export default function MemberPage({ lang }) {
-  const c = COPY[lang];
+  const c = COPY[lang] ?? textFor(lang).member;
 
   return (
     <>

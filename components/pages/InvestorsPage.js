@@ -4,34 +4,26 @@ import FormSection from "@/components/FormSection";
 import Faq from "@/components/Faq";
 import JsonLd from "@/components/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
-import { pageMetadata } from "@/lib/metadata";
+import { textFor } from "@/lib/i18n";
 
-export const metadata = pageMetadata({
-  title: "Investors & Partnerships | CV. Karya Putra Ragil",
-  description: "Investment and partnership opportunities with Karya Putra Ragil, a business group in Madiun, East Java expanding from construction into trading, F&B and travel.",
-  ogTitle: "Investors & Partnerships | CV. Karya Putra Ragil",
-  ogDescription: "Investment and partnership opportunities with Karya Putra Ragil, a business group in Madiun, East Java expanding from construction into trading, F&B and travel.",
-  locale: "en_US",
-  path: "/en/investors",
-  alternates: { id: "/investor", en: "/en/investors", "x-default": "/investor" },
-});
+export default function InvestorsPage({ lang }) {
+  const t = textFor(lang).investors;
 
-export default function InvestorsEnPage() {
   return (
     <>
-      <JsonLd data={breadcrumbSchema("en", 4)} />
+      <JsonLd data={breadcrumbSchema(lang, 4)} />
       <main>
         <section className="hero-sub">
           <div className="bg">
-            <Image src="/images/f029f0c7-9a69-4392-bcbe-ce5308011fa2.png" alt="Workers welding a steel structure on a construction site at dusk" loading="eager" width={1376} height={768} sizes="(max-width: 767px) 100vw, 50vw" />
+            <Image src="/images/f029f0c7-9a69-4392-bcbe-ce5308011fa2.png" alt={t.k1} loading="eager" width={1376} height={768} sizes="(max-width: 767px) 100vw, 50vw" />
           </div>
           <div className="wrap relative">
-            <p className="kicker reveal">{"Investors & Partnerships"}</p>
+            <p className="kicker reveal">{t.k2}</p>
             <h1 className="mt-6 max-w-4xl reveal">
-              {"Driving sustainable growth, "}
-              <em>creating long-term value.</em>
+              {t.k3}
+              <em>{t.k4}</em>
             </h1>
-            <p className="mute mt-6 max-w-2xl text-lg reveal">We are opening strategic partnership opportunities to accelerate our expansion.</p>
+            <p className="mute mt-6 max-w-2xl text-lg reveal">{t.k5}</p>
           </div>
         </section>
         <section className="ifacts">
@@ -39,19 +31,19 @@ export default function InvestorsEnPage() {
             <div className="ifacts-g">
               <div className="ifact reveal">
                 <span className="ifact-n">2015</span>
-                <span className="ifact-l">Established</span>
+                <span className="ifact-l">{t.k6}</span>
               </div>
               <div className="ifact reveal">
                 <span className="ifact-n">7</span>
-                <span className="ifact-l">Business units</span>
+                <span className="ifact-l">{t.k7}</span>
               </div>
               <div className="ifact reveal">
                 <span className="ifact-n">Madiun</span>
-                <span className="ifact-l">East Java</span>
+                <span className="ifact-l">{t.k8}</span>
               </div>
               <div className="ifact reveal">
-                <span className="ifact-n">Complete</span>
-                <span className="ifact-l">Legal standing</span>
+                <span className="ifact-n">{t.k9}</span>
+                <span className="ifact-l">{t.k10}</span>
               </div>
             </div>
           </div>
@@ -60,15 +52,15 @@ export default function InvestorsEnPage() {
           <div className="wrap">
             <div className="uhead reveal">
               <div>
-                <p className="kicker ukick">Why KPR</p>
+                <p className="kicker ukick">{t.k11}</p>
                 <h2 className="mt-5">
-                  {"Reasons to "}
-                  <em>grow with us</em>
-                  .
+                  {t.k12}
+                  <em>{t.k13}</em>
+                  {t.k14}
                 </h2>
               </div>
               <div className="uhead-r">
-                <p className="mute">Three things that underpin every partnership we build.</p>
+                <p className="mute">{t.k15}</p>
               </div>
             </div>
             <div className="ugrid icards">
@@ -85,8 +77,8 @@ export default function InvestorsEnPage() {
                   <div className="ucard-top">
                     <span className="unum">01</span>
                   </div>
-                  <h3 className="uname">A clear foundation</h3>
-                  <p className="udesc">Operating since 2015 with full legal standing and clients across government, private and individual sectors.</p>
+                  <h3 className="uname">{t.k16}</h3>
+                  <p className="udesc">{t.k17}</p>
                 </div>
                 <span className="ubar" aria-hidden="true" />
               </div>
@@ -103,8 +95,8 @@ export default function InvestorsEnPage() {
                   <div className="ucard-top">
                     <span className="unum">02</span>
                   </div>
-                  <h3 className="uname">Connected businesses</h3>
-                  <p className="udesc">Construction projects drive fabrication and material supply. The building store lays the ground for online sales.</p>
+                  <h3 className="uname">{t.k18}</h3>
+                  <p className="udesc">{t.k19}</p>
                 </div>
                 <span className="ubar" aria-hidden="true" />
               </div>
@@ -119,8 +111,8 @@ export default function InvestorsEnPage() {
                   <div className="ucard-top">
                     <span className="unum">03</span>
                   </div>
-                  <h3 className="uname">Careful governance</h3>
-                  <p className="udesc">Decisions follow prudence and Good Corporate Governance.</p>
+                  <h3 className="uname">{t.k20}</h3>
+                  <p className="udesc">{t.k21}</p>
                 </div>
                 <span className="ubar" aria-hidden="true" />
               </div>
@@ -131,10 +123,10 @@ export default function InvestorsEnPage() {
           <div className="wrap">
             <div className="uhead reveal">
               <div>
-                <p className="kicker ukick">Growth Map</p>
+                <p className="kicker ukick">{t.k22}</p>
                 <h2 className="mt-5">
-                  {"From a welding shop to a "}
-                  <em>multi-sector company</em>
+                  {t.k23}
+                  <em>{t.k24}</em>
                   .
                 </h2>
               </div>
@@ -146,32 +138,32 @@ export default function InvestorsEnPage() {
               <li className="itl-i reveal">
                 <span className="itl-dot" />
                 <p className="itl-k">2015</p>
-                <h3 className="itl-t">Founded</h3>
-                <p className="itl-d">Established on 19 September 2015, headquartered in Madiun.</p>
+                <h3 className="itl-t">{t.k25}</h3>
+                <p className="itl-d">{t.k26}</p>
               </li>
               <li className="itl-i reveal">
                 <span className="itl-dot" />
-                <p className="itl-k">Today</p>
-                <h3 className="itl-t">Running</h3>
-                <p className="itl-d">Construction, metal fabrication, mechanical-electrical, building store and supply.</p>
+                <p className="itl-k">{t.k27}</p>
+                <h3 className="itl-t">{t.k28}</h3>
+                <p className="itl-d">{t.k29}</p>
               </li>
               <li className="itl-i reveal">
                 <span className="itl-dot" />
-                <p className="itl-k">Today</p>
+                <p className="itl-k">{t.k27}</p>
                 <h3 className="itl-t">{"Food & Beverage"}</h3>
-                <p className="itl-d">A culinary unit complementing our food supply trade.</p>
+                <p className="itl-d">{t.k30}</p>
               </li>
               <li className="itl-i reveal">
                 <span className="itl-dot" />
-                <p className="itl-k">Today</p>
-                <h3 className="itl-t">{"Tour & Travel, Rental & Charter"}</h3>
-                <p className="itl-d">Rental, charter and tour travel services.</p>
+                <p className="itl-k">{t.k27}</p>
+                <h3 className="itl-t">{t.k31}</h3>
+                <p className="itl-d">{t.k32}</p>
               </li>
               <li className="itl-i reveal">
                 <span className="itl-dot" />
-                <p className="itl-k">Ahead</p>
-                <h3 className="itl-t">{"Websites & online stores"}</h3>
-                <p className="itl-d">An online channel for each business unit.</p>
+                <p className="itl-k">{t.k33}</p>
+                <h3 className="itl-t">{t.k34}</h3>
+                <p className="itl-d">{t.k35}</p>
               </li>
             </ol>
           </div>
@@ -180,10 +172,10 @@ export default function InvestorsEnPage() {
           <div className="wrap">
             <div className="uhead reveal">
               <div>
-                <p className="kicker ukick">Legal Standing</p>
+                <p className="kicker ukick">{t.k36}</p>
                 <h2 className="mt-5">
-                  {"Registered and "}
-                  <em>fully licensed</em>
+                  {t.k37}
+                  <em>{t.k38}</em>
                   .
                 </h2>
               </div>
@@ -201,8 +193,8 @@ export default function InvestorsEnPage() {
                   <div className="ucard-top">
                     <span className="unum">01</span>
                   </div>
-                  <h3 className="uname">Notarial Deed</h3>
-                  <p className="udesc">Dian Nuryanti, S.E., S.H., M.Kn. Deed number AHU-00483.AH.02.01 TH 2018, dated 19 November 2018.</p>
+                  <h3 className="uname">{t.k39}</h3>
+                  <p className="udesc">{t.k40}</p>
                 </div>
                 <span className="ubar" aria-hidden="true" />
               </div>
@@ -217,8 +209,8 @@ export default function InvestorsEnPage() {
                   <div className="ucard-top">
                     <span className="unum">02</span>
                   </div>
-                  <h3 className="uname">Ministry of Law Decree</h3>
-                  <p className="udesc">AHU-0011956-AH.01.14 of 2021.</p>
+                  <h3 className="uname">{t.k41}</h3>
+                  <p className="udesc">{t.k42}</p>
                 </div>
                 <span className="ubar" aria-hidden="true" />
               </div>
@@ -234,8 +226,8 @@ export default function InvestorsEnPage() {
                   <div className="ucard-top">
                     <span className="unum">03</span>
                   </div>
-                  <h3 className="uname">Business ID (NIB)</h3>
-                  <p className="udesc">Business registration number 1239000211793.</p>
+                  <h3 className="uname">{t.k43}</h3>
+                  <p className="udesc">{t.k44}</p>
                 </div>
                 <span className="ubar" aria-hidden="true" />
               </div>
@@ -246,15 +238,15 @@ export default function InvestorsEnPage() {
           <div className="wrap">
             <div className="uhead reveal">
               <div>
-                <p className="kicker ukick">Partnership Opportunities</p>
+                <p className="kicker ukick">{t.k45}</p>
                 <h2 className="mt-5">
-                  {"Room to "}
-                  <em>work together</em>
+                  {t.k46}
+                  <em>{t.k47}</em>
                   .
                 </h2>
               </div>
               <div className="uhead-r">
-                <p className="mute">A few ways we can collaborate. Let's talk through what fits.</p>
+                <p className="mute">{t.k48}</p>
               </div>
             </div>
             <div className="ugrid icards">
@@ -270,8 +262,8 @@ export default function InvestorsEnPage() {
                   <div className="ucard-top">
                     <span className="unum">01</span>
                   </div>
-                  <h3 className="uname">Project collaboration</h3>
-                  <p className="udesc">Partnering on construction and metal fabrication projects, from planning to delivery.</p>
+                  <h3 className="uname">{t.k49}</h3>
+                  <p className="udesc">{t.k50}</p>
                 </div>
                 <span className="ubar" aria-hidden="true" />
               </div>
@@ -288,8 +280,8 @@ export default function InvestorsEnPage() {
                   <div className="ucard-top">
                     <span className="unum">02</span>
                   </div>
-                  <h3 className="uname">{"Materials & equipment supply"}</h3>
-                  <p className="udesc">Supply partnerships for building materials and equipment rental on projects.</p>
+                  <h3 className="uname">{t.k51}</h3>
+                  <p className="udesc">{t.k52}</p>
                 </div>
                 <span className="ubar" aria-hidden="true" />
               </div>
@@ -305,8 +297,8 @@ export default function InvestorsEnPage() {
                   <div className="ucard-top">
                     <span className="unum">03</span>
                   </div>
-                  <h3 className="uname">New unit development</h3>
-                  <p className="udesc">{"Help grow our Food & Beverage and Tour & Travel units, including rental and charter."}</p>
+                  <h3 className="uname">{t.k53}</h3>
+                  <p className="udesc">{t.k54}</p>
                 </div>
                 <span className="ubar" aria-hidden="true" />
               </div>
@@ -324,27 +316,25 @@ export default function InvestorsEnPage() {
                 </svg>
               </div>
               <div className="idoc-t">
-                <p className="kicker ukick">Documents</p>
+                <p className="kicker ukick">{t.k55}</p>
                 <h2>
-                  {"Company deck "}
-                  <em>on request</em>
+                  {t.k56}
+                  <em>{t.k57}</em>
                   .
                 </h2>
-                <p className="mute">We share our company profile and supporting documents directly after a first conversation.</p>
+                <p className="mute">{t.k58}</p>
               </div>
-              <a href="https://wa.me/6285156778896?text=Hello%20KPR%2C%20I%20am%20interested%20in%20partnership%20opportunities%20and%20would%20like%20to%20request%20the%20CV.%20Karya%20Putra%20Ragil%20company%20deck." target="_blank" rel="noopener" className="btn btn-cu idoc-b">
+              <a href={t.k59} target="_blank" rel="noopener" className="btn btn-cu idoc-b">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
                   <path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z" />
                   <path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1.2-1.6-2-1-1 .9a5 5 0 0 1-2.5-2.5l.9-1-1-2z" />
-                </svg>
-                Request the company deck via WhatsApp
-              </a>
+                </svg>{t.k60}</a>
             </div>
           </div>
         </section>
-        <FormSection kind="investor" lang="en" />
-        <Faq page="investor" lang="en" className="sec light" />
-        <CtaSection lang="en" />
+        <FormSection kind="investor" lang={lang} />
+        <Faq page="investor" lang={lang} className="sec light" />
+        <CtaSection lang={lang} />
       </main>
     </>
   );

@@ -1,0 +1,29 @@
+* { box-sizing: border-box; margin: 0; }
+body { font: 16px/1.5 system-ui, sans-serif; background: #EAE7E2; color: #1A1A1A; }
+button, input, .primary { font: inherit; min-height: 46px; border-radius: 12px; }
+button { cursor: pointer; border: 1px solid #d5d0c8; background: #fff; color: inherit; padding: 0 1rem; }
+:focus-visible { outline: 3px solid #DD611F; outline-offset: 2px; }
+input { width: 100%; border: 1px solid #d5d0c8; background: #fff; padding: 0 .9rem; }
+.primary { display: flex; align-items: center; justify-content: center; border: 0; background: #DD611F; color: #fff; font-weight: 700; text-decoration: none; }
+.box { background: #fff; border-radius: 20px; padding: 1.4rem; box-shadow: 0 18px 40px -30px rgba(26, 26, 26, .5); }
+.error { color: #a3280b; }
+.login { min-height: 100dvh; display: grid; place-items: center; padding: 1rem; background: #1A1A1A; }
+.login form { width: min(100%, 360px); display: grid; gap: 1rem; }
+.login img { width: 56px; margin: auto; }
+.login h1 { font-size: 1.4rem; text-align: center; }
+.login label { display: grid; gap: .35rem; font-size: .9rem; font-weight: 600; }
+header { display: flex; gap: .6rem; align-items: center; padding: .8rem max(1rem, calc(50% - 540px)); background: #1A1A1A; color: #fff; }
+header strong { margin-right: auto; }
+header button { background: transparent; border-color: #555; }
+.list { max-width: 1112px; margin: auto; padding: 1.2rem 1rem 3rem; display: grid; gap: 1rem; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; }
+.stats button { display: grid; padding: .8rem; border-radius: 16px; }
+.stats b { font-size: 1.8rem; line-height: 1.2; }
+.stats button[aria-pressed="true"] { border-color: #DD611F; box-shadow: inset 0 0 0 1px #DD611F; }
+.cards { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+article { display: flex; flex-direction: column; gap: .5rem; overflow-wrap: anywhere; }
+article h2 { font-size: 1.15rem; }
+.tag { align-self: start; background: #fbe9df; color: #9a3d0c; border-radius: 99px; padding: .15rem .7rem; font-size: .75rem; font-weight: 700; }
+.meta, dt { color: #6b665f; font-size: .85rem; }
+dl { display: grid; gap: .3rem; margin-bottom: auto; }
+dl div { display: grid; grid-template-columns: 6rem 1fr; gap: .5rem; }

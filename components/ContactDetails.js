@@ -1,3 +1,4 @@
+import { textFor } from "@/lib/i18n";
 import Hours from "@/components/Hours";
 import { BUSINESS } from "@/lib/business";
 
@@ -18,7 +19,7 @@ const Numbers = ({ list }) => (
 );
 
 export default function ContactDetails({ lang }) {
-  const t = TEXT[lang];
+  const t = TEXT[lang] ?? textFor(lang).contactDetails;
 
   return (
     <dl className="legal">

@@ -1,3 +1,4 @@
+import { textFor } from "@/lib/i18n";
 import Image from "next/image";
 import Link from "next/link";
 import LangSwitch from "@/components/LangSwitch";
@@ -44,7 +45,7 @@ export default function Footer({ lang }) {
               </svg>
               <span>
                 WhatsApp
-                <small>{lang === "id" ? "Chat dengan admin" : "Chat with our admin"}</small>
+                <small>{textFor(lang).ui.waSmall}</small>
               </span>
             </a>
             <a className="ft-action" href={`https://www.instagram.com/${BUSINESS.instagram}/`} {...external}>
@@ -61,12 +62,12 @@ export default function Footer({ lang }) {
             <a className="ft-action" href={BUSINESS.mapsUrl} {...external}>
               <Pin />
               <span>
-                {lang === "id" ? "Lihat lokasi" : "View location"}
+                {textFor(lang).ui.viewLocation}
                 <small>{BUSINESS.streetAddress || BUSINESS.region[lang]}</small>
               </span>
             </a>
           </div>
-          <p className="ft-title ft-hours-title">{lang === "id" ? "Jam operasional" : "Opening hours"}</p>
+          <p className="ft-title ft-hours-title">{textFor(lang).ui.hoursTitle}</p>
           <Hours lang={lang} className="ft-hours" />
         </div>
       </div>

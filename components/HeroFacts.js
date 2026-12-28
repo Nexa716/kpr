@@ -1,3 +1,4 @@
+import { textFor } from "@/lib/i18n";
 import Link from "next/link";
 // Trust strip in the phone hero. Every figure comes from the site's own content:
 // founding year, the seven operating units, and the business being legally registered.
@@ -9,7 +10,7 @@ const FACTS = {
 export default function HeroFacts({ lang }) {
   return (
     <dl className="hero-facts reveal">
-      {FACTS[lang].map(([value, label, href]) => (
+      {(FACTS[lang] ?? textFor(lang).heroFacts).map(([value, label, href]) => (
         <div key={label}>
           <dt>{label}</dt>
           <dd>{href ? <Link href={href}>{value} →</Link> : value}</dd>

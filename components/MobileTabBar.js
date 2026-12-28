@@ -1,5 +1,6 @@
 "use client";
 
+import { textFor } from "@/lib/i18n";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import NavIcon from "@/components/NavIcons";
@@ -17,14 +18,14 @@ export default function MobileTabBar({ lang }) {
   const pathname = usePathname();
 
   return (
-    <nav className="tabbar" aria-label={lang === "id" ? "Navigasi cepat" : "Quick navigation"}>
+    <nav className="tabbar" aria-label={textFor(lang).ui.quickNav}>
       {TABS.map((route, i) => {
         const href = ROUTES[lang][route];
         const active = href === pathname;
         return (
           <Link key={href} href={href} className={active ? "on" : ""} aria-current={active ? "page" : undefined}>
             <NavIcon route={route} />
-            <span>{LABELS[lang][i]}</span>
+            <span>{(LABELS[lang] ?? textFor(lang).tabbar)[i]}</span>
           </Link>
         );
       })}

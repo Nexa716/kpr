@@ -1,3 +1,4 @@
+import { textFor } from "@/lib/i18n";
 import Link from "next/link";
 // Static trust strip under the hero (tablet and desktop; phones already have the facts inside the hero).
 // Every value comes from the site's own content.
@@ -20,7 +21,7 @@ export default function FactStrip({ lang }) {
   return (
     <div className="factstrip">
       <dl className="wrap">
-        {FACTS[lang].map(([label, value, href]) => (
+        {(FACTS[lang] ?? textFor(lang).factStrip).map(([label, value, href]) => (
           <div key={label} className="reveal">
             <dt>{label}</dt>
             <dd>{href ? <Link href={href}>{value} →</Link> : value}</dd>

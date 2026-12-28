@@ -12,7 +12,7 @@ import { siteGraph } from "@/lib/schema";
 // The <html> document shared by both root layouts; only `lang` differs.
 export default function SiteShell({ lang, children }) {
   return (
-    <html lang={lang} data-scroll-behavior="smooth">
+    <html lang={lang === "zh" ? "zh-CN" : lang} data-scroll-behavior="smooth">
       <body>
         <noscript>
           <style>{".reveal{opacity:1!important;transform:none!important;filter:none!important}.hero-title .ln>span{transform:none!important}"}</style>
