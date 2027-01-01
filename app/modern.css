@@ -434,6 +434,31 @@ footer > .wrap.ft-bottom { padding-top: 1.25rem !important; padding-bottom: 1.25
 /* home project photos stay two-up on phones (theme.css forces one column) */
 @media (max-width: 639px) { .grid.proj2 { grid-template-columns: repeat(2, 1fr) !important; gap: 0.7rem; } }
 
+/* ---------- about: vision & mission, drawn as one welded steel frame ---------- */
+.vm { --beam: clamp(8px, 1vw, 12px); display: grid; gap: var(--beam); padding: var(--beam); border-radius: var(--r); background: var(--k); }
+.vm h2 { margin: 0; color: var(--or); font-size: clamp(1.5rem, 1.2rem + 1vw, 2.1rem); line-height: 1.1; }
+.vm p { margin: 0; max-width: none; }
+.vm-vision { display: flex; flex-direction: column; }
+.vm-vision img { width: 100%; height: auto !important; aspect-ratio: 16 / 10; object-fit: cover; object-position: 50% 42%; border-radius: 10px; }
+.vm-vision > div { padding: clamp(1.4rem, 3vw, 2.5rem) clamp(0.9rem, 2.4vw, 2rem); }
+.vm-vision p { margin-top: 0.9rem; color: var(--dw); font-family: var(--f-head); font-weight: 600; font-size: clamp(1.25rem, 1rem + 1.1vw, 1.8rem); line-height: 1.35; letter-spacing: -0.02em; }
+.vm .vm-title { padding: 0.9rem clamp(0.9rem, 2.4vw, 1.5rem); }
+.vm-list { display: grid; gap: var(--beam); margin: 0; padding: 0; list-style: none; }
+.vm-list li { display: flex; gap: 1rem; align-items: flex-start; padding: 1.25rem 1.1rem; border-radius: 10px; background: var(--dw); }
+.vm-list p { color: var(--g); font-size: 1rem; font-weight: 500; line-height: 1.6; }
+.vm-list svg { flex: none; width: 30px; height: 30px; fill: none; stroke: var(--or-ink); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+@media (min-width: 640px) {
+  .vm-list { grid-template-columns: 1fr 1fr; }
+  .vm-list li { flex-direction: column; justify-content: space-between; gap: 2rem; padding: 1.5rem; }
+}
+@media (min-width: 900px) {
+  .vm { grid-template-columns: 1fr 1.1fr; grid-template-rows: auto 1fr; }
+  .vm-vision { grid-row: 1 / -1; }
+  .vm-vision img { flex: 1; min-height: 260px; }
+  .vm-list p { font-size: 1.15rem; }
+  .vm-list svg { width: 40px; height: 40px; }
+}
+
 /* ---------- about: company story ---------- */
 .story { display: flex; flex-direction: column; gap: clamp(2rem, 4vw, 3.5rem); }
 .story-head { display: grid; gap: 2rem; align-items: center; }

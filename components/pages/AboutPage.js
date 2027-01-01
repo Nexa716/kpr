@@ -3,6 +3,7 @@ import Image from "next/image";
 import AboutStory from "@/components/AboutStory";
 import CtaSection from "@/components/CtaSection";
 import JsonLd from "@/components/JsonLd";
+import VisionMission from "@/components/VisionMission";
 import { breadcrumbSchema } from "@/lib/schema";
 import { textFor } from "@/lib/i18n";
 import { ROUTES } from "@/lib/site";
@@ -29,35 +30,7 @@ export default function AboutPage({ lang }) {
           </div>
         </section>
         <AboutStory lang={lang} />
-        <section className="light sec">
-          <div className="wrap grid lg:grid-cols-12 gap-12">
-            <div className="lg:col-span-5 reveal">
-              <p className="kicker">{t.k6}</p>
-              <p className="disp text-2xl md:text-3xl mt-6" style={{ lineHeight: "1.3" }}>{t.k7}</p>
-            </div>
-            <div className="lg:col-span-6 lg:col-start-7 reveal">
-              <p className="kicker mb-4">{t.k8}</p>
-              <ul>
-                <li className="border-t hair py-5 grid grid-cols-[3rem_1fr]">
-                  <span className="num">01</span>
-                  <span className="mute">{t.k9}</span>
-                </li>
-                <li className="border-t hair py-5 grid grid-cols-[3rem_1fr]">
-                  <span className="num">02</span>
-                  <span className="mute">{t.k10}</span>
-                </li>
-                <li className="border-t hair py-5 grid grid-cols-[3rem_1fr]">
-                  <span className="num">03</span>
-                  <span className="mute">{t.k11}</span>
-                </li>
-                <li className="border-t hair py-5 grid grid-cols-[3rem_1fr]">
-                  <span className="num">04</span>
-                  <span className="mute">{t.k12}</span>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </section>
+        <VisionMission t={t} />
         <section className="sec">
           <div className="wrap grid lg:grid-cols-12 gap-12">
             <div className="lg:col-span-4 reveal">
