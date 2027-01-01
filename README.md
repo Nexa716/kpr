@@ -19,6 +19,7 @@ npm run dev
 | FAQ (visible text and structured data) | `lib/faq.js` |
 | Business structured data | `lib/schema.js` |
 | Production domain (canonical URLs, sitemap) | `lib/seo.js` |
+| Summary for AI assistants, built from the data above | `app/llms.txt/route.js` |
 | Page content | `app/(id)/` and `app/(en)/` |
 | Visual style | `app/modern.css` (loaded after `app/theme.css`) |
 

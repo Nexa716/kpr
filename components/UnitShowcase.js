@@ -4,7 +4,7 @@ import Link from "next/link";
 import { ROUTES } from "@/lib/site";
 
 // [anchor on the business units page, name, description, photo id]
-const UNITS = {
+export const UNITS = {
   id: [
     ["konstruksi", "Konstruksi & Sipil", "Dari perencanaan hingga serah terima: bangunan gedung, rumah, dan pekerjaan sipil untuk instansi pemerintah, swasta, maupun perorangan.", "235b06ad-8fec-4c43-be0d-e81a56ed5c21.jpg"],
     ["fabrikasi", "Pengelasan & Fabrikasi Logam", "Rangka baja, kanopi, pagar, dan produk logam atau aluminium, dikerjakan presisi sesuai gambar dan kebutuhan Anda.", "aa82cfa7-12a9-4bbf-9150-cda609366d8f.jpg"],
