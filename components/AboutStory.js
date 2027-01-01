@@ -12,7 +12,7 @@ const COPY = {
     ],
     pillars: ["Alokasi modal yang pruden", "Eksekusi operasional terukur", "Mitigasi risiko", "Good governance"],
     closing: "Dengan rekam jejak yang teruji dan menekankan diversifikasi klien, kami berkomitmen menjaga standar legalitas terverifikasi dan 100% patuh terhadap regulasi serta tata kelola demi menciptakan pertumbuhan yang berkelanjutan dan nilai jangka panjang.",
-    alt: ["Pagar besi custom dengan ornamen gunungan wayang", "Rangka dan besi hollow di workshop fabrikasi logam"],
+    alt: ["Ilustrasi kawasan usaha terpadu dengan bengkel baja, gudang, kafe, dan armada kendaraan", "Gedung bertingkat dengan taman di halaman depan", "Dua pekerja menggerinda rangka besi di workshop fabrikasi logam"],
   },
   en: {
     kicker: "CV. Karya Putra Ragil",
@@ -23,7 +23,7 @@ const COPY = {
     ],
     pillars: ["Prudent capital allocation", "Measured operational execution", "Risk mitigation", "Good governance"],
     closing: "With a proven track record and an emphasis on client diversification, we are committed to verified legal standards and 100% compliance with regulation and governance, to create sustainable growth and long-term value.",
-    alt: ["Custom steel gate with wayang gunungan ornaments", "Steel frames and hollow sections in a metal fabrication workshop"],
+    alt: ["Illustration of an integrated business complex with a steel workshop, warehouse, café and vehicle fleet", "Multi-storey building with a landscaped front garden", "Two workers grinding a steel frame in a metal fabrication workshop"],
   },
 };
 
@@ -39,8 +39,9 @@ export default function AboutStory({ lang }) {
             <h2 className="mt-5">{t.lead}</h2>
           </div>
           <div className="story-photos reveal">
-            <Image src="/images/aa82cfa7-12a9-4bbf-9150-cda609366d8f.jpg" alt={t.alt[0]} width={1024} height={768} sizes="(max-width: 767px) 60vw, 30vw" />
-            <Image src="/images/27f67b10-2590-4507-b476-5b2c6f15793a.jpg" alt={t.alt[1]} width={2560} height={1438} sizes="(max-width: 767px) 60vw, 30vw" />
+            <Image src="/images/tentang/kompleks-usaha.jpg" alt={t.alt[0]} width={1344} height={756} sizes="(max-width: 899px) 100vw, 50vw" />
+            <Image src="/images/tentang/gedung.jpg" alt={t.alt[1]} width={1200} height={1600} sizes="(max-width: 899px) 50vw, 25vw" />
+            <Image src="/images/tentang/fabrikasi.jpg" alt={t.alt[2]} width={680} height={680} sizes="(max-width: 899px) 50vw, 25vw" />
           </div>
         </div>
         <div className="story-body">
